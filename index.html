@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vyankatesh Rohokale | Software Engineer</title>
+<meta name="description" content="Vyankatesh Rohokale is a backend and cloud software engineer in Pune, India, who also researches how AI agent tooling fails. Python, Java, AWS, LLM applications.">
+<meta property="og:title" content="Vyankatesh Rohokale | Software Engineer">
+<meta property="og:description" content="Backend and cloud engineer. I also measure how AI tooling fails.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Vyankatesh Rohokale","jobTitle":"Software Engineer","address":{"@type":"PostalAddress","addressLocality":"Pune","addressCountry":"IN"},"email":"mailto:piyushrohokale2525@gmail.com","sameAs":["https://github.com/VyankateshRohokale","https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7/","https://vyankatesh.hashnode.dev","https://leetcode.com/u/Vyankateshrohokale2525","https://www.codechef.com/users/vyankatesh9111"]}
+</script>
+<style>
+:root{
+  --bg:#F1F3F6; --panel:#E7EAF0; --ink:#11151C; --muted:#566072; --line:#D5DAE3;
+  --clean:#CBD2DE; --find:#4B5BD8; --crit:#E0364B; --on-ink:#F1F3F6;
+  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
+  --body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0F1319; --panel:#171C25; --ink:#E8ECF3; --muted:#94A0B4; --line:#232A36;
+    --clean:#2A3342; --find:#7B88F0; --crit:#FF6B7D; --on-ink:#0F1319;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0F1319; --panel:#171C25; --ink:#E8ECF3; --muted:#94A0B4; --line:#232A36;
+  --clean:#2A3342; --find:#7B88F0; --crit:#FF6B7D; --on-ink:#0F1319;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration-color:var(--find);text-underline-offset:3px;text-decoration-thickness:2px}
+a:hover{color:var(--find)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--find);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
+.bar .name{font:700 18px var(--display);text-decoration:none;letter-spacing:-.01em}
+.bar nav{display:flex;gap:20px;align-items:center;font-size:15px}
+.bar nav a{text-decoration:none;color:var(--muted)}
+.bar nav a:hover{color:var(--ink)}
+#theme{border:1px solid var(--line);background:transparent;color:var(--ink);width:34px;height:34px;border-radius:6px;cursor:pointer;font-size:15px}
+
+/* hero */
+.hero{padding:56px 0 24px}
+.hero h1{font:800 clamp(38px,7vw,76px)/1.02 var(--display);letter-spacing:-.035em;margin:0 0 20px;max-width:15ch}
+.hero .who{max-width:56ch;color:var(--muted);font-size:19px;margin:0 0 28px}
+.hero .who b{color:var(--ink);font-weight:600}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:56px}
+.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--ink)}
+.btn.solid{background:var(--ink);color:var(--on-ink)}
+.btn.solid:hover{background:var(--find);border-color:var(--find);color:#fff}
+.btn.ghost:hover{background:var(--ink);color:var(--on-ink)}
+
+/* scan matrix */
+.scan{background:var(--panel);border-radius:14px;padding:clamp(18px,3vw,32px)}
+.scan h2{font:700 clamp(20px,3vw,28px)/1.2 var(--display);letter-spacing:-.02em;margin:0 0 6px}
+.scan .sub{margin:0 0 20px;color:var(--muted);max-width:62ch;font-size:16px}
+.dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(13px,1fr));gap:5px;margin:0 0 20px}
+.dot{aspect-ratio:1;border-radius:50%;background:var(--clean);transition:background .25s,opacity .25s,transform .25s}
+.dot.f{background:var(--find)}
+.dot.c{background:var(--crit)}
+.dots.pending .dot{background:var(--clean)}
+.dots.dim .dot{opacity:.12}
+.dots.dim[data-show="clean"] .dot:not(.f):not(.c),
+.dots.dim[data-show="find"] .dot.f,
+.dots.dim[data-show="crit"] .dot.c{opacity:1;transform:scale(1.15)}
+.legend{display:flex;flex-wrap:wrap;gap:10px}
+.legend button{display:inline-flex;align-items:center;gap:9px;font:500 15px var(--body);color:var(--ink);background:transparent;
+  border:2px solid var(--line);border-radius:6px;padding:8px 14px;cursor:pointer}
+.legend button:hover{border-color:var(--ink)}
+.legend button[aria-pressed="true"]{border-color:var(--ink);background:var(--bg)}
+.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.legend .k-clean i{background:var(--clean)}
+.legend .k-find i{background:var(--find)}
+.legend .k-crit i{background:var(--crit)}
+.legend b{font-weight:700}
+.scan .src{margin:18px 0 0;font-size:15px}
+
+/* sections */
+section{display:grid;grid-template-columns:200px 1fr;gap:24px 40px;padding:64px 0 0}
+section>h2{font:700 22px/1.2 var(--display);letter-spacing:-.02em;margin:0;position:sticky;top:20px;align-self:start}
+.rows{display:flex;flex-direction:column}
+.job{padding:0 0 36px}
+.job + .job{border-top:1px solid var(--line);padding-top:28px}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;margin-bottom:12px}
+.job-head h3{font:700 20px/1.3 var(--display);margin:0;letter-spacing:-.01em}
+.job-head span{color:var(--muted);font-size:15px}
+.ledger{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
+.ledger li{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:baseline}
+.ledger .n{font:800 26px/1 var(--display);letter-spacing:-.03em}
+.ledger .n.q{font-size:20px;color:var(--muted);font-weight:700}
+.ledger p{margin:0;max-width:62ch}
+.entry{padding:0 0 28px;max-width:62ch}
+.entry h3{font:700 20px/1.3 var(--display);margin:0 0 4px;letter-spacing:-.01em}
+.entry .tech{color:var(--muted);font-size:15px;margin:0 0 8px}
+.entry p{margin:0 0 6px}
+.lines p{margin:0 0 8px;max-width:64ch}
+.lines b{font-weight:600}
+
+footer{margin-top:80px;padding:56px 0 64px;border-top:2px solid var(--ink)}
+footer .big{font:800 clamp(26px,5vw,52px)/1.1 var(--display);letter-spacing:-.03em;word-break:break-word}
+footer .big a{text-decoration-thickness:3px}
+footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 0}
+footer .fine{margin:22px 0 0;color:var(--muted);font-size:15px}
+
+/* extra CSS touches */
+::selection{background:var(--find);color:#fff}
+h1,h2,h3{text-wrap:balance}
+section{scroll-margin-top:12px}
+html{scrollbar-color:var(--clean) transparent}
+
+/* links: underline draws in on hover */
+main a:not(.btn),footer a{text-decoration:none;background:linear-gradient(var(--find),var(--find)) 0 100%/100% 2px no-repeat;
+  transition:background-size .25s ease,color .2s}
+main a:not(.btn):hover,footer a:hover{background-size:100% 100%;color:#fff}
+.bar nav a{background:none}
+.bar .name{background:none}
+
+/* buttons: lift and press */
+.btn{transition:transform .15s,background .2s,color .2s,border-color .2s;box-shadow:0 0 0 0 var(--find)}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 0 var(--find)}
+.btn:active{transform:translate(0,0);box-shadow:0 0 0 0 var(--find)}
+
+/* work ledger: row lights up on hover or keyboard focus */
+.ledger li{transition:transform .2s;padding:4px 0}
+.ledger li:hover{transform:translateX(6px)}
+.ledger li .n{transition:color .2s}
+.ledger li:hover .n{color:var(--find)}
+
+/* dots: hovering a legend button previews its group without clicking */
+.scan:has(.k-crit:hover) .dots:not(.dim) .dot:not(.c),
+.scan:has(.k-find:hover) .dots:not(.dim) .dot:not(.f),
+.scan:has(.k-clean:hover) .dots:not(.dim) .dot.c,
+.scan:has(.k-clean:hover) .dots:not(.dim) .dot.f{opacity:.18}
+.dot:hover{transform:scale(1.5)}
+
+/* scroll-driven effects, only where the browser supports them */
+@supports (animation-timeline:scroll()){
+  body::before{content:"";position:fixed;inset:0 0 auto 0;height:3px;background:var(--find);
+    transform-origin:0 50%;transform:scaleX(0);z-index:50;animation:progress linear both;animation-timeline:scroll(root)}
+  @keyframes progress{to{transform:scaleX(1)}}
+  .job,.entry{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
+  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+}
+
+@media (max-width:760px){
+  section{grid-template-columns:1fr;gap:18px;padding-top:48px}
+  section>h2{position:static}
+  .bar{flex-wrap:wrap;row-gap:6px}
+  .bar nav{width:100%;justify-content:space-between;gap:12px;font-size:14px}
+  .ledger li{grid-template-columns:70px 1fr;gap:12px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before{transition:none!important;animation:none!important}
+  .ledger li:hover,.btn:hover,.dot:hover{transform:none}
+}
+@media print{#theme,.legend{display:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <a class="name" href="#top">Vyankatesh Rohokale</a>
+    <nav aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#research">Research</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+      <button id="theme" aria-label="Toggle light and dark theme" title="Toggle theme">&#9680;</button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <div class="hero">
+      <h1>I build backend systems and measure how AI tooling fails.</h1>
+      <p class="who"><b>Software engineer in Pune, India.</b> I ship Python and Java services on AWS, build LLM features, and run my own studies on AI agent security. Studying Computer Science at Symbiosis International University, and open to internships.</p>
+      <div class="actions">
+        <a class="btn solid" href="mailto:piyushrohokale2525@gmail.com">Email me</a>
+        <a class="btn ghost" href="Vyankatesh_Rohokale_Resume.pdf">Download resume</a>
+        <a class="btn ghost" href="https://github.com/VyankateshRohokale">GitHub</a>
+      </div>
+
+      <div class="scan" role="group" aria-labelledby="scan-title">
+        <h2 id="scan-title">I scanned 618 public AI agent skills. Most had something to flag.</h2>
+        <p class="sub">Each dot is one skill from a stratified sample of 387 GitHub repos. A scanner finding is not proof of malice, and risk tracked how much executable code a skill had, not how popular it was.</p>
+        <div class="dots pending" id="dots" aria-hidden="true"></div>
+        <div class="legend" id="legend">
+          <button type="button" class="k-crit" data-k="crit" aria-pressed="false"><i></i><span><b>248</b> high or critical</span></button>
+          <button type="button" class="k-find" data-k="find" aria-pressed="false"><i></i><span><b>145</b> lower-severity findings</span></button>
+          <button type="button" class="k-clean" data-k="clean" aria-pressed="false"><i></i><span><b>225</b> no finding</span></button>
+        </div>
+        <p class="src">63.6% had at least one finding and 40.1% had a high or critical one. <a href="https://vyankatesh.hashnode.dev/i-statically-scanned-618-public-agent-skills-here-s-what-the-scanner-actually-found">Read the write-up</a>. Dot counts are rounded from those percentages.</p>
+      </div>
+    </div>
+
+    <section id="work">
+      <h2>Work</h2>
+      <div class="rows">
+        <div class="job">
+          <div class="job-head"><h3>Junior Developer, VIVY TECH (USA)</h3><span>Jan 2025 to present, remote</span></div>
+          <ul class="ledger">
+            <li><span class="n">-40%</span><p>API latency, by re-architecting Python backend services into modular microservices.</p></li>
+            <li><span class="n">-30%</span><p>LLM hallucinations, by engineering and iterating production prompts.</p></li>
+            <li><span class="n">2x</span><p>data-processing throughput, by automating manual data workflows in Python.</p></li>
+            <li><span class="n q">Shipped</span><p>AI pipelines and services on AWS (EC2, S3, Lambda) with US-based engineers.</p></li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>Full-Stack Engineering Intern, MHTECHIN</h3><span>May to Jul 2025</span></div>
+          <ul class="ledger">
+            <li><span class="n">+40%</span><p>task execution speed across multiple teams, with internal tools in Python (Flask) and Java.</p></li>
+            <li><span class="n">10+ h</span><p>saved per developer each week by automating repetitive tasks with Python scripts.</p></li>
+            <li><span class="n">-60%</span><p>deployment issues, by introducing Docker-based rollouts and GitHub Actions CI/CD improvements.</p></li>
+            <li><span class="n">-35%</span><p>support queries, with Tkinter desktop tools for non-technical staff.</p></li>
+          </ul>
+        </div>
+        <div class="job">
+          <div class="job-head"><h3>Open Source, Metasploit and Eclipse Thingweb</h3><span>Dec 2026</span></div>
+          <ul class="ledger">
+            <li><span class="n">Merged</span><p><a href="https://github.com/rapid7/metasploit-payloads/pull/825">PR #825</a> in rapid7/metasploit-payloads (2,000+ stars): the Python Meterpreter TCP transport reconnected without SSL after a dropped connection, so SSL handlers never got a valid session. Fixed it, with 151 lines of unit tests, across Python 2.7 and 3.3 to 3.5.</p></li>
+            <li><span class="n">Merged</span><p><a href="https://github.com/rapid7/metasploit-payloads/pull/826">PR #826</a>: on Python 3 the closed-connection check compared bytes to a string and never fired, so a closed peer was noticed only at timeout. One-line fix plus regression tests.</p></li>
+            <li><span class="n">Merged</span><p><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">PR #108</a> in eclipse-thingweb/td-tools: prerequisites and clone steps for the code generator README.</p></li>
+            <li><span class="n q">Submitted</span><p>earlier pull requests to <a href="https://github.com/numpy/numpy/pull/27396">NumPy</a>, <a href="https://github.com/TheAlgorithms/Java/pull/5655">TheAlgorithms/Java</a> and <a href="https://github.com/TheAlgorithms/C/pull/1425">TheAlgorithms/C</a>, not merged.</p></li>
+            <li><span class="n q">Open</span><p>now: a bug fix in <a href="https://github.com/PyAr/pyafipws/pull/170">PyAr/pyafipws</a> and a delete-expense feature in <a href="https://github.com/Iamstanlee/expense_bud/pull/12">Expense Bud</a>.</p></li>
+          </ul>
+      </div>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <div class="rows">
+        <div class="entry">
+          <h3>Static analysis of 618 public AI agent skills</h3>
+          <p>The scan above. A high risk score is not the same as malicious: it followed executable code, not stars (Spearman rho 0.01).</p>
+          <p><a href="https://vyankatesh.hashnode.dev/i-statically-scanned-618-public-agent-skills-here-s-what-the-scanner-actually-found">Read on Hashnode</a></p>
+        </div>
+        <div class="entry">
+          <h3>Are AI-assisted commits reverted more often?</h3>
+          <p>A matched study of 663 commit pairs across 378 public repos. The honest result was a null with low statistical power, so I documented the limits and how large a conclusive study would need to be.</p>
+          <p><a href="https://vyankatesh.hashnode.dev/are-ai-assisted-commits-reverted-more-often-i-checked-663-matched-pairs-the-honest-answer-is-can-t-tell">Read on Hashnode</a></p>
+        </div>
+        <p class="fine" style="color:var(--muted);font-size:15px;margin:0">Independent write-ups, not peer reviewed. More at <a href="https://vyankatesh.hashnode.dev">vyankatesh.hashnode.dev</a>.</p>
+      </div>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="rows">
+        <div class="entry">
+          <h3>Clau, AI financial advisory chatbot</h3>
+          <p class="tech">Angular, TypeScript, FastAPI, Python, Gemini API, Vercel</p>
+          <p>A full-stack advisor chat app with chat, dashboard and insights views. Angular front end, FastAPI back end on the Gemini API.</p>
+          <p><a href="https://financialadvisorychatbot.vercel.app">Live demo</a> and code: <a href="https://github.com/VyankateshRohokale/financialadvisorychatbot">front end</a>, <a href="https://github.com/VyankateshRohokale/Clau_AI_backend">back end</a></p>
+        </div>
+        <div class="entry">
+          <h3>GenAI Chat Application</h3>
+          <p class="tech">Python, LangChain, Docker, AWS EC2, Azure Web Apps</p>
+          <p>A LangChain chat app containerized with Docker and deployed on both AWS EC2 and Azure Web Apps.</p>
+        </div>
+        <div class="entry">
+          <h3>ShieldX Antivirus</h3>
+          <p class="tech">Python, Tkinter, multithreading</p>
+          <p>A desktop file scanner with multithreaded scanning and a quarantine feature. <a href="https://github.com/VyankateshRohokale/SheildX">Code on GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <div class="lines">
+        <p><b>Languages</b> Python, Java, JavaScript, TypeScript, SQL, C++, C, C#, Bash</p>
+        <p><b>Backend and web</b> Flask, FastAPI, Spring Boot, REST APIs, microservices, Angular</p>
+        <p><b>Cloud and DevOps</b> AWS (EC2, S3, Lambda), Azure Web Apps, Docker, GitHub Actions, CI/CD, Git</p>
+        <p><b>Databases</b> MySQL, PostgreSQL</p>
+        <p><b>AI and ML</b> LangChain, LLM integration, prompt engineering</p>
+        <p><b>Core CS</b> Data structures and algorithms, operating systems, OOP, distributed systems</p>
+      </div>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <div class="lines">
+        <p><b>B.Tech, Computer Science</b> Symbiosis International University, Aug 2026 to May 2029</p>
+        <p><b>Diploma, Computer Engineering</b> CSMSS Chh. Shahu College of Polytechnic, Jul 2023 to Jul 2026</p>
+        <p><b>Certifications</b> AWS Certified Cloud Practitioner (2025). Deloitte AI Virtual Experience (2025).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="big"><a href="mailto:piyushrohokale2525@gmail.com">piyushrohokale2525@gmail.com</a></div>
+    <div class="actions" style="margin:20px 0 0"><button type="button" class="btn ghost" id="copy" style="background:transparent;color:inherit;font-family:inherit;cursor:pointer">Copy email address</button><span id="copied" role="status" style="align-self:center;color:var(--muted);font-size:15px"></span></div>
+    <div class="links">
+      <a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7/">LinkedIn</a>
+      <a href="https://github.com/VyankateshRohokale">GitHub</a>
+      <a href="https://vyankatesh.hashnode.dev">Blog</a>
+      <a href="https://leetcode.com/u/Vyankateshrohokale2525">LeetCode</a>
+      <a href="https://www.codechef.com/users/vyankatesh9111">CodeChef</a>
+      <a href="Vyankatesh_Rohokale_Resume.pdf">Resume (PDF)</a>
+    </div>
+    <p class="fine">Pune, India. Replies within a day or two.</p>
+  </footer>
+</div>
+
+<script>
+(function(){
+  /* theme */
+  var root=document.documentElement,btn=document.getElementById('theme');
+  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
+  btn.addEventListener('click',function(){
+    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
+    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
+    try{localStorage.setItem('theme',next)}catch(e){}
+  });
+
+  /* in-page links: scroll directly so they work even where #anchors are blocked */
+  document.addEventListener('click',function(e){
+    var a=e.target.closest('a[href^="#"]');if(!a)return;
+    var id=a.getAttribute('href').slice(1),el=id?document.getElementById(id):document.body;if(!el)return;
+    e.preventDefault();
+    var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    el.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});
+    try{history.replaceState(null,'','#'+id)}catch(x){}
+  });
+
+  /* copy email */
+  var cb=document.getElementById('copy'),msg=document.getElementById('copied'),mail='piyushrohokale2525@gmail.com';
+  cb.addEventListener('click',function(){
+    function ok(){msg.textContent='Copied';setTimeout(function(){msg.textContent=''},2000)}
+    function fallback(){var t=document.createElement('textarea');t.value=mail;document.body.appendChild(t);t.select();
+      try{document.execCommand('copy');ok()}catch(x){msg.textContent=mail}document.body.removeChild(t)}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(mail).then(ok,fallback)}else{fallback()}
+  });
+
+  /* 618 skills: 248 high/critical, 145 other findings, 225 none */
+  var TOTAL=618,CRIT=248,FIND=145,dots=document.getElementById('dots'),frag=document.createDocumentFragment(),cells=[];
+  for(var i=0;i<TOTAL;i++){var d=document.createElement('span');d.className='dot'+(i<CRIT?' c':i<CRIT+FIND?' f':'');frag.appendChild(d);cells.push(d)}
+  dots.appendChild(frag);
+
+  /* one scan sweep on load; static if reduced motion */
+  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(still){dots.classList.remove('pending')}
+  else{
+    cells.forEach(function(c,i){c.style.transitionDelay=(i*1.6)+'ms'});
+    requestAnimationFrame(function(){requestAnimationFrame(function(){dots.classList.remove('pending')})});
+    setTimeout(function(){cells.forEach(function(c){c.style.transitionDelay=''})},1800);
+  }
+
+  /* legend filter */
+  var legend=document.getElementById('legend');
+  legend.addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;
+    var on=b.getAttribute('aria-pressed')==='true';
+    [].forEach.call(legend.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed','false')});
+    if(on){dots.classList.remove('dim');dots.removeAttribute('data-show')}
+    else{b.setAttribute('aria-pressed','true');dots.classList.add('dim');dots.setAttribute('data-show',b.dataset.k)}
+  });
+})();
+</script>
+</body>
+</html>
