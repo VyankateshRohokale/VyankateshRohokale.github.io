@@ -81,6 +81,7 @@ details a{color:var(--fg)}
 .todo{margin-top:20px;border-top:1px dashed #56608C}
 .todo li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed #56608C}
 .todo li span{color:var(--amber)}
+.res{border-top:1px solid var(--line)}.res li{border-bottom:1px solid var(--line)}.res li span{color:var(--fg);font-weight:600;white-space:nowrap}.proj .note{font-size:16px}.note a{color:var(--fg)}
 .act{display:inline-block;margin-bottom:12px;padding:11px 20px;border:1px solid var(--slate);border-radius:99px;color:var(--fg);font-weight:500;background:#000;text-decoration:none}
 .act:hover{background:var(--fg);color:#000}
 .key{display:grid;gap:3px}.key li::before{content:"";display:inline-block;width:11px;height:11px;margin-right:11px;background:var(--c)}
@@ -129,8 +130,8 @@ details a{color:var(--fg)}
 </header>
 
 <section class="part wrap" id="merged">
-  <div class="copy"><h2>Merged at CrowdStrike, Metasploit and Ceph</h2>
-    <p class="lead">Nine pull requests in December 2026, reviewed and accepted by teams behind leading security, storage and Web of Things software.</p>
+  <div class="copy"><h2>Big names.<br>Real bugs.<br>My fixes, merged.</h2>
+    <p class="lead">Nine pull requests accepted at CrowdStrike, Metasploit, Ceph and Eclipse Thingweb in December 2026.</p>
     <div class="org"><h3>CrowdStrike</h3><p>A cybersecurity giant, <a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-gartner-magic-quadrant-for-endpoint-protection/">named a Leader by Gartner</a> in endpoint protection seven times in a row. FalconPy is its official Python SDK.</p>
     <div class="prs">
       <details data-pr="8"><summary><b>Every machine's full output, not just page one</b><span>CrowdStrike/falconpy #1546</span></summary><div>
@@ -174,13 +175,16 @@ details a{color:var(--fg)}
 </section>
 
 <section class="part wrap" id="projects">
-  <div class="copy"><h2>What I'm building</h2>
-    <article class="proj"><h3>Loadweir</h3><p class="status">In progress</p>
+  <div class="copy"><h2>What I build</h2>
+    <article class="proj"><h3>Loadweir</h3>
       <p>A load balancer that checks its servers' health, adds or removes them as traffic changes, and routes around the ones that freeze.</p><p class="with">Go, Docker, Prometheus, k6</p>
-      <ul class="todo"><li>Benchmark results <span>Coming soon</span></li><li>Live demo <span>Coming soon</span></li><li>Source code <span>Coming soon</span></li></ul></article>
-    <article class="proj"><h3>AI incident investigator</h3><p class="status">Up next</p>
-      <p>Reads Loadweir's logs and metrics after a failure, names the likely cause and shows its evidence. I will test it on faults I cause on purpose.</p><p class="with">Python, LLM tool use, evaluation</p>
-      <ul class="todo"><li>Accuracy on unseen faults <span>Coming soon</span></li><li>Live demo <span>Coming soon</span></li><li>Source code <span>Coming soon</span></li></ul></article>
+      <ul class="todo res"><li>Slowest request when a server freezes <span>10 s, now 2 s</span></li><li>Failed requests when one of three servers crashes <span>0</span></li><li>Delay it adds at 1,000 requests a second <span>0.2 ms</span></li><li>First request on a new server after a traffic jump <span>0.87 s</span></li></ul>
+      <p class="note">Median results, measured on one laptop. <a href="https://github.com/VyankateshRohokale/loadweir#benchmarks">See how I tested it</a></p>
+      <div class="links"><a href="https://loadweir.onrender.com/_loadweir/">Live demo</a><a href="https://github.com/VyankateshRohokale/loadweir">Loadweir code</a></div>
+      <p class="note">The demo can take a minute to wake up.</p></article>
+    <article class="proj"><h3>Weirwatch</h3><p class="status">In progress</p>
+      <p>An AI incident investigator. It reads Loadweir's logs and metrics after a failure, names the likely cause and shows its evidence. I made 72 incidents with known causes to test it on.</p><p class="with">Python, LLM tool use, evaluation</p>
+      <ul class="todo"><li>Accuracy with a real AI model <span>Coming soon</span></li><li>Live demo <span>Coming soon</span></li><li>Source code <span>Coming soon</span></li></ul></article>
     <article class="proj"><h3>watchmend and sponsorcheck</h3>
       <p>Two command-line tools for Debian packagers. One repairs the files that track new upstream releases. The other runs 27 checks on a package before a sponsor sees it.</p><p class="with">Python standard library only, 149 tests</p>
       <div class="links"><a href="https://github.com/VyankateshRohokale/watchmend">watchmend code</a><a href="https://github.com/VyankateshRohokale/sponsorcheck">sponsorcheck code</a></div></article>
