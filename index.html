@@ -66,7 +66,7 @@ details strong{color:var(--fg);font-weight:600}
 details a{color:var(--fg)}
 .org{margin-top:76px}
 .org h3{font-size:clamp(32px,3.1vw,46px);font-weight:600;line-height:1.1;letter-spacing:-.025em}
-.org p{margin-top:12px;color:var(--dim);max-width:50ch}.org>p a{color:var(--fg)}
+.org p{margin-top:12px;color:var(--dim);max-width:50ch}.org>p a{color:var(--fg)}.org .status{color:var(--amber);font-weight:500;margin-top:6px}
 .small{margin-top:28px;display:grid;gap:18px}
 .small li{display:grid;gap:1px;padding:3px 0 3px 18px;border-left:2px solid var(--line)}
 .small li:hover,.small li:focus-within{border-color:var(--blue)}
@@ -124,6 +124,7 @@ nav,main{transition:opacity .35s}
   body{font-size:17px}nav .wrap{gap:18px;font-size:16px;padding:22px 0}nav a,nav button{white-space:nowrap}nav button span{display:none}
   summary b{font-size:22px}.job dl div{grid-template-columns:1fr;gap:0}.job ul{gap:28px 24px}
 }
+@media (max-width:350px){nav .wrap{gap:12px;font-size:14px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after,nav,main,#paper img,#paper.on img{transition:none}}
 </style>
 </head>
@@ -143,7 +144,7 @@ nav,main{transition:opacity .35s}
     <p class="lead">Nine pull requests accepted at CrowdStrike, Metasploit, Ceph and Eclipse Thingweb in December 2026.</p>
     <div class="org"><h3>CrowdStrike</h3><p>A cybersecurity giant, <a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-gartner-magic-quadrant-for-endpoint-protection/">named a Leader by Gartner</a> in endpoint protection seven times in a row. FalconPy is its official Python SDK.</p>
     <div class="prs">
-      <details data-pr="8"><summary><b>Every machine's full output, not just page one</b><span>CrowdStrike/falconpy #1546</span></summary><div>
+      <details data-pr="8"><summary><b>Every machine's full output, not just page one</b><span>CrowdStrike/falconpy #1546, merged into the samples branch</span></summary><div>
         <p><strong>The bug.</strong> FalconPy's sample for running one command on many machines printed only the first page of each result, so long output was cut off.</p>
         <p><strong>The fix.</strong> It now fetches every page for each machine, and closes the sessions only after the last one. It came with nine tests, and four of them fail on the old code.</p><a href="https://github.com/CrowdStrike/falconpy/pull/1546">Read #1546 on GitHub</a></div></details>
     </div></div>
@@ -174,9 +175,13 @@ nav,main{transition:opacity .35s}
     <ul class="small">
       <li data-pr="4"><a href="https://github.com/eclipse-thingweb/td-tools/pull/110">eclipse-thingweb/td-tools #110</a><span>Exported the protocol detection helpers, with tests</span></li>
       <li data-pr="7"><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">eclipse-thingweb/td-tools #108</a><span>Setup steps for the code generator</span></li></ul></div>
+    <div class="org"><h3>Debian</h3><p class="status">In progress, not uploaded to Debian yet</p>
+      <p>I have maintainer access to stepic on Salsa, Debian's code server, and I'm adopting the package after it lost its maintainer. My updated packaging was reviewed by Jeroen Ploemen.</p>
+    <ul class="small">
+      <li><a href="https://salsa.debian.org/debian/stepic">debian/stepic</a><span>A tool that hides data inside images</span></li></ul></div>
     <div class="org"><h3>Credited by name</h3>
     <ul class="small">
-      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy</a><span>Thanked by the maintainer in the update that takes my fix to the main branch</span></li>
+      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy #1549</a><span>Contributor credit, approved by Dixon Styres at CrowdStrike. Merge pending</span></li>
       <li><a href="https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin">Rapid7's Metasploit Wrap-Up</a><span>Named in the weekly release notes for the hashdump docs</span></li>
       <li><a href="https://github.com/lagunamanuel/logsentry/releases/tag/v1.6.3">LogSentry 1.6.3</a><span>Thanked for reporting failed SSH logins being counted twice, and testing the fix</span></li></ul></div>
   </div>
@@ -236,7 +241,7 @@ nav,main{transition:opacity .35s}
 <section class="end wrap" id="contact"><div class="wave" data-shape="4"></div>
   <h2>Have something that breaks?</h2>
   <div><a class="mail" href="mailto:piyushrohokale2525@gmail.com">piyushrohokale2525@gmail.com</a></div>
-  <div class="row"><button class="act" id="copy" type="button">Copy email address</button><a href="Vyankatesh_Rohokale_Resume.pdf">Resume</a><a href="https://github.com/VyankateshRohokale">GitHub</a><a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7">LinkedIn</a><span style="color:var(--dim)">Looking for software engineering and AI internships</span></div>
+  <div class="row"><button class="act" id="copy" type="button">Copy email address</button><a href="Vyankatesh_Rohokale_Resume.pdf">Resume</a><a href="https://github.com/VyankateshRohokale">GitHub</a><a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7">LinkedIn</a><a href="https://github.com/sponsors/VyankateshRohokale">Sponsor my open source work</a><span style="color:var(--dim)">Looking for software engineering and AI internships</span></div>
 </section>
 </main>
 
