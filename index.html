@@ -103,6 +103,15 @@ details a{color:var(--fg)}
 .end .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:34px}
 .end .act{margin:0}
 
+nav,main{transition:opacity .35s}
+.reading nav,.reading main{opacity:0}.reading{overflow:hidden}
+.reading.plain #swarm{opacity:0}
+#paper{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;padding:0 0 40px;border:0;background:none;color:var(--fg);overflow-y:auto;overscroll-behavior:contain}
+#paper::backdrop{background:none}
+#paper .bar{position:sticky;top:0;z-index:1;display:flex;gap:26px;align-items:center;width:min(860px,100% - 28px);margin:0 auto;padding:18px 0;font-weight:500;background:#000}
+#paper .bar button{margin-left:auto;padding:8px 0}#paper .bar a{padding:8px 0}
+#paper img{display:block;width:min(860px,100% - 28px);height:auto;margin:0 auto;clip-path:inset(0 0 100% 0);opacity:0;transition:opacity .25s}
+#paper.on img{clip-path:inset(0);opacity:1;transition:clip-path .55s cubic-bezier(.3,.7,.2,1),opacity .1s}
 @media (max-width:900px){
   .wrap{width:calc(100% - 44px)}
   .part{grid-template-columns:1fr;gap:0;padding:7vh 0 4vh}
@@ -115,7 +124,7 @@ details a{color:var(--fg)}
   body{font-size:17px}nav .wrap{gap:18px;font-size:16px;padding:22px 0}nav a,nav button{white-space:nowrap}nav button span{display:none}
   summary b{font-size:22px}.job dl div{grid-template-columns:1fr;gap:0}.job ul{gap:28px 24px}
 }
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after,nav,main,#paper img,#paper.on img{transition:none}}
 </style>
 </head>
 <body>
@@ -231,13 +240,18 @@ details a{color:var(--fg)}
 </section>
 </main>
 
+<dialog id="paper" aria-label="Resume"><div class="bar"><a href="Vyankatesh_Rohokale_Resume.pdf" download>Download PDF</a><a href="Vyankatesh_Rohokale_Resume.pdf" target="_blank" rel="noopener">Open PDF</a><button id="shut" type="button">Close</button></div>
+<img id="sheet" src="resume.webp" width="1406" height="1988" fetchpriority="low" alt="Resume of Vyankatesh Rohokale. The PDF version has text you can select and search."></dialog>
+
 <script id="vs" type="x-shader/x-vertex">#version 300 es
 precision highp float;
 in vec4 aR;      // four random numbers per particle
 in vec2 aName;   // where it sits in the name, in px from the h1's corner
+in vec2 aDoc;    // where it sits on the resume, 0 to 1
 in vec2 aCell;   // which of the 618 skills it belongs to, and that skill's severity
 uniform vec2 uRes; uniform float uDpr,uT,uTm,uS,uIntro,uHi,uOut,uFrozen,uCols;
 uniform vec4 uBox[5];   // centre x,y and half size of each picture, in px
+uniform vec4 uSheet; uniform float uDoc;   // the resume's place on screen, and how far the particles have gathered
 uniform vec2 uMouse; uniform vec3 uShock; uniform float uPush;
 out vec4 vC;
 const vec3 W=vec3(.90,.93,1.),B=vec3(.36,.50,1.),HOT=vec3(1.,.34,.18),AMB=vec3(1.,.68,.22),SL=vec3(.27,.33,.58);
@@ -285,6 +299,8 @@ void main(){
   p+=mess*vec2(sin(p.y*.006+uT*.6+aR.x*5.),cos(p.x*.006-uT*.5+aR.y*5.))*uRes.y*.085;
   vec4 c=mix(ca,cb,m); float sz=mix(sa,sb,m);
   if(uIntro<1.){ float i=ease(0.,1.,clamp(uIntro*1.7-aR.w*.7,0.,1.)); vec2 q=vec2(uRes.x*(aR.x*1.5-.25),uRes.y*(.5+.42*sin(aR.x*9.+aR.y*1.4)*aR.z)); p=mix(q,p,i); c.a*=.25+.75*i; }
+  if(uDoc>0.){ float g=ease(0.,1.,clamp(uDoc*1.6-aR.w*.6,0.,1.)); vec2 q=uSheet.xy+aDoc*uSheet.zw;
+    p=mix(p,q,g)+sin(PI*g)*vec2(sin(aR.y*6.+p.y*.005),cos(aR.x*6.+p.x*.005))*uRes.y*.1; c=mix(c,vec4(mix(W,B,aR.z*.35),.85),g); sz=mix(sz,1.45,g); }
   // cursor pushes particles away, a click sends a shock through them
   vec2 d=p-uMouse; float r=length(d)+.001, h=exp(-r*r/6000.)*uPush; p+=d/r*h*50.; float heat=h;
   vec2 e=p-uShock.xy; float er=length(e)+.001, ring=exp(-pow((er-uShock.z*900.)/70.,2.))*exp(-uShock.z*2.2); p+=e/er*ring*90.; heat+=ring;
@@ -297,6 +313,7 @@ void main(){ float d=length(gl_PointCoord-.5); float a=vC.a*smoothstep(.5,.28,d)
 
 <script>
 const $=id=>document.getElementById(id);
+let swarm=null;
 (async()=>{
 const cv=$('swarm'),gl=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});
 const nogl=()=>{$('motion').remove();$('freeze').remove();document.querySelectorAll('.stage .pic,.wave').forEach(e=>e.style.display='none')};
@@ -314,7 +331,7 @@ const sev=[...Array(248).fill(2),...Array(145).fill(1),...Array(225).fill(0)];
 for(let i=617;i;i--){const j=Math.floor(rnd()*(i+1));[sev[i],sev[j]]=[sev[j],sev[i]]}
 const R=new Float32Array(N*4).map(rnd),C=new Float32Array(N*2);for(let i=0;i<N;i++){C[i*2]=i%618;C[i*2+1]=sev[i%618]}
 const buf=(name,data,n)=>{const b=gl.createBuffer(),l=gl.getAttribLocation(P,name);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,0,0);return b};
-buf('aR',R,4);buf('aCell',C,2);const nameBuf=buf('aName',new Float32Array(N*2),2);
+buf('aR',R,4);buf('aCell',C,2);const nameBuf=buf('aName',new Float32Array(N*2),2),docBuf=buf('aDoc',new Float32Array(N*2),2);
 
 await Promise.race([document.fonts.load('800 100px "Funnel Display"'),new Promise(r=>setTimeout(r,2500))]);
 document.documentElement.classList.add('gl');
@@ -330,6 +347,19 @@ function sampleName(){
   /* neighbours in the name should not be neighbours elsewhere: ids are already random via aR */
   gl.bindBuffer(gl.ARRAY_BUFFER,nameBuf);gl.bufferData(gl.ARRAY_BUFFER,out,gl.STATIC_DRAW);
 }
+/* the dark pixels of the resume are where the particles land */
+const sheet=$('sheet');let doc=0,docTo=0,docReady=false,docBox=[0,0,1,1];
+function sampleDoc(){
+  const c=document.createElement('canvas'),x=c.getContext('2d',{willReadFrequently:true}),w=c.width=900,h=c.height=Math.round(900*sheet.naturalHeight/sheet.naturalWidth);x.drawImage(sheet,0,0,w,h);
+  const d=x.getImageData(0,0,w,h).data,on=[];for(let i=0;i<d.length;i+=4)if(d[i]+d[i+1]+d[i+2]<480)on.push(i>>2);
+  if(!on.length)return false;
+  const o=new Float32Array(N*2);for(let i=0;i<N;i++){const p=on[Math.random()*on.length|0];o[i*2]=(p%w+Math.random())/w;o[i*2+1]=((p/w|0)+Math.random())/h}
+  gl.bindBuffer(gl.ARRAY_BUFFER,docBuf);gl.bufferData(gl.ARRAY_BUFFER,o,gl.STATIC_DRAW);return docReady=true;
+}
+swarm={
+  gather(){if(!run||gl.isContextLost())return false;try{if(!docReady&&!(sheet.naturalWidth&&sampleDoc()))return false}catch{return false}docTo=1;return true},
+  scatter(){docTo=0}
+};
 const stages=[...document.querySelectorAll('[data-shape]')].sort((a,b)=>a.dataset.shape-b.dataset.shape),box=new Float32Array(20);
 let pageW=0;
 function size(){W=innerWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;gl.viewport(0,0,cv.width,cv.height);if(W!==pageW){pageW=W;sampleName()}dirty=true}
@@ -370,16 +400,40 @@ function frame(now){
     if(state==='frozen'&&(since+=dt)>2){state='out';say('No answer for 2 seconds, so its requests now go to the other two.')}
     const go=(v,to,k)=>v+(to-v)*Math.min(1,dt*k);frozen=go(frozen,state==='ok'?0:1,7);out=go(out,state==='out'?1:0,3.2);
   }
+  if(run)doc=docTo>doc?Math.min(1,doc+dt/.95):Math.max(0,doc-dt/.95);else doc=0;
+  if($('paper').open){const b=sheet.getBoundingClientRect();docBox=[b.left,b.top,b.width,b.height]}
   const want=measure();S=S===null||!run?want:S+(want-S)*Math.min(1,dt*7);
   gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uDpr,dpr);gl.uniform1f(U.uT,T);gl.uniform1f(U.uTm,Tm);gl.uniform1f(U.uS,S);gl.uniform1f(U.uIntro,intro);gl.uniform1f(U.uHi,hi);
-  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform4fv(U['uBox[0]'],box);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
+  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform4fv(U['uBox[0]'],box);gl.uniform1f(U.uDoc,doc);gl.uniform4f(U.uSheet,...docBox);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
   gl.uniform1f(U.uCols,Math.max(12,Math.round(Math.sqrt(618*box[14]/box[15]))));
   gl.drawArrays(gl.POINTS,0,N);
 }
 requestAnimationFrame(t=>{last=t;frame(t)});
-cv.addEventListener('webglcontextlost',()=>{document.documentElement.classList.remove('gl');nogl()});
+cv.addEventListener('webglcontextlost',()=>{swarm=null;document.documentElement.classList.remove('gl');nogl()});
 })();
+
+/* the resume opens here; with a modifier key, or without this script, the link still opens the PDF */
+const paper=$('paper'),root=document.documentElement;let timers=[],pushed=false,backTo=0;
+const later=(f,ms)=>timers.push(setTimeout(f,ms)),stop=()=>{timers.forEach(clearTimeout);timers=[]};
+function openPaper(){
+  stop();backTo=scrollY;root.classList.add('reading');paper.showModal();paper.scrollTop=0;
+  const flying=swarm?.gather();root.classList.toggle('plain',!flying);
+  later(()=>paper.classList.add('on'),flying?1050:60);
+  try{history.scrollRestoration='manual';history.pushState({paper:1},'');pushed=true}catch{pushed=false}
+}
+function closePaper(){
+  if(!paper.open||!root.classList.contains('reading'))return;
+  stop();paper.classList.remove('on');
+  later(()=>{swarm?.scatter();root.classList.remove('reading','plain');paper.close()},200);
+}
+const leave=()=>pushed?history.back():closePaper();
+document.querySelectorAll('main a[href$="Resume.pdf"]').forEach(a=>a.addEventListener('click',e=>{if(e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||!paper.showModal)return;e.preventDefault();openPaper()}));
+addEventListener('popstate',()=>{pushed=false;closePaper()});
+$('shut').onclick=leave;
+paper.addEventListener('cancel',e=>{e.preventDefault();leave()});
+paper.addEventListener('close',()=>{stop();scrollTo({top:backTo,behavior:'instant'});try{history.scrollRestoration='auto'}catch{}swarm?.scatter();paper.classList.remove('on');root.classList.remove('reading','plain')});
+paper.addEventListener('click',e=>{if(e.target===paper)leave();else if(e.target.id==='sheet'||e.target.className==='bar')paper.classList.add('on')});
 
 $('copy').onclick=async e=>{const b=e.currentTarget,m='piyushrohokale2525@gmail.com';let ok=true;
   try{await navigator.clipboard.writeText(m)}catch{const t=document.createElement('textarea');t.value=m;document.body.append(t);t.select();ok=document.execCommand('copy');t.remove()}
