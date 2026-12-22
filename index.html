@@ -3,366 +3,383 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vyankatesh Rohokale | Software Engineer</title>
-<meta name="description" content="Vyankatesh Rohokale is a backend and cloud software engineer in Pune, India, who also researches how AI agent tooling fails. Python, Java, AWS, LLM applications.">
-<meta property="og:title" content="Vyankatesh Rohokale | Software Engineer">
-<meta property="og:description" content="Backend and cloud engineer. I also measure how AI tooling fails.">
+<title>Vyankatesh Rohokale | Backend, cloud and AI engineer</title>
+<meta name="description" content="Vyankatesh Rohokale is a backend, cloud and AI engineer in Pune, India, with merged code in Metasploit, CrowdStrike FalconPy, Eclipse Thingweb and Ceph.">
+<meta property="og:title" content="Vyankatesh Rohokale">
+<meta property="og:description" content="Backend, cloud and AI engineer. Merged code in Metasploit, CrowdStrike FalconPy, Eclipse Thingweb and Ceph.">
 <meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Cpath d='M6 7l10 18L26 7' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Vyankatesh Rohokale","jobTitle":"Software Engineer","address":{"@type":"PostalAddress","addressLocality":"Pune","addressCountry":"IN"},"email":"mailto:piyushrohokale2525@gmail.com","sameAs":["https://github.com/VyankateshRohokale","https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7/","https://vyankatesh.hashnode.dev","https://leetcode.com/u/Vyankateshrohokale2525","https://www.codechef.com/users/vyankatesh9111"]}
-</script>
+<link href="https://fonts.googleapis.com/css2?family=Funnel+Display:wght@500;600;800&family=Funnel+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#F1F3F6; --panel:#E7EAF0; --ink:#11151C; --muted:#566072; --line:#D5DAE3;
-  --clean:#CBD2DE; --find:#4B5BD8; --crit:#E0364B; --on-ink:#F1F3F6;
-  --display:"Bricolage Grotesque","Avenir Next","Segoe UI",system-ui,sans-serif;
-  --body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root:not([data-theme="light"]){
-    --bg:#0F1319; --panel:#171C25; --ink:#E8ECF3; --muted:#94A0B4; --line:#232A36;
-    --clean:#2A3342; --find:#7B88F0; --crit:#FF6B7D; --on-ink:#0F1319;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0F1319; --panel:#171C25; --ink:#E8ECF3; --muted:#94A0B4; --line:#232A36;
-  --clean:#2A3342; --find:#7B88F0; --crit:#FF6B7D; --on-ink:#0F1319;
-}
+:root{--fg:#EEF1FF;--dim:#A3ACC9;--line:#2A3050;--blue:#86A4FF;--hot:#FF6A45;--amber:#FFBE55;--slate:#7382BE;
+  --display:"Funnel Display","Avenir Next",system-ui,sans-serif;--text:"Funnel Sans","Avenir Next",system-ui,sans-serif}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 var(--body);-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration-color:var(--find);text-underline-offset:3px;text-decoration-thickness:2px}
-a:hover{color:var(--find)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--find);outline-offset:3px;border-radius:4px}
-.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+html{background:#000;scroll-behavior:smooth;scroll-padding-top:40px}
+body{margin:0;color:var(--fg);font:400 18px/1.6 var(--text);-webkit-font-smoothing:antialiased;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}p,li span{text-wrap:pretty}
+a{color:inherit;text-underline-offset:5px;text-decoration-thickness:1px;text-decoration-color:var(--slate)}
+a:hover{text-decoration-color:var(--fg)}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;padding:0}
+:focus-visible{outline:2px solid var(--blue);outline-offset:5px;border-radius:3px}
+#swarm{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:0}
+nav,main{position:relative;z-index:1}
+.wrap{width:min(1320px,100% - 80px);margin-inline:auto}
 
-/* top bar */
-.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0}
-.bar .name{font:700 18px var(--display);text-decoration:none;letter-spacing:-.01em}
-.bar nav{display:flex;gap:20px;align-items:center;font-size:15px}
-.bar nav a{text-decoration:none;color:var(--muted)}
-.bar nav a:hover{color:var(--ink)}
-#theme{border:1px solid var(--line);background:transparent;color:var(--ink);width:34px;height:34px;border-radius:6px;cursor:pointer;font-size:15px}
+nav{position:absolute;inset:0 0 auto;z-index:3}
+nav .wrap{display:flex;gap:30px;padding:30px 0;align-items:center}
+nav a{text-decoration:none;color:var(--dim)}nav a:hover{color:var(--fg)}
+nav button{margin-left:auto;color:var(--dim)}nav button:hover{color:var(--fg)}
 
-/* hero */
-.hero{padding:56px 0 24px}
-.hero h1{font:800 clamp(38px,7vw,76px)/1.02 var(--display);letter-spacing:-.035em;margin:0 0 20px;max-width:15ch}
-.hero .who{max-width:56ch;color:var(--muted);font-size:19px;margin:0 0 28px}
-.hero .who b{color:var(--ink);font-weight:600}
-.actions{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:56px}
-.btn{display:inline-block;padding:11px 20px;border-radius:6px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--ink)}
-.btn.solid{background:var(--ink);color:var(--on-ink)}
-.btn.solid:hover{background:var(--find);border-color:var(--find);color:#fff}
-.btn.ghost:hover{background:var(--ink);color:var(--on-ink)}
+.hero{min-height:100svh;display:grid;align-content:center;gap:clamp(26px,4vh,48px);padding:96px 0 48px}
+h1{font-weight:800;font-size:min(15.6vw,31svh,290px);line-height:.88;letter-spacing:-.045em}
+h1 span{display:block;width:max-content}
+.gl h1{color:transparent}
+.hero .low{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:26px 60px}
+.hero p{font-size:clamp(20px,1.9vw,27px);line-height:1.4;max-width:31ch}
+.hero .low div{display:flex;gap:28px;font-weight:500}
 
-/* scan matrix */
-.scan{background:var(--panel);border-radius:14px;padding:clamp(18px,3vw,32px)}
-.scan h2{font:700 clamp(20px,3vw,28px)/1.2 var(--display);letter-spacing:-.02em;margin:0 0 6px}
-.scan .sub{margin:0 0 20px;color:var(--muted);max-width:62ch;font-size:16px}
-.dots{display:grid;grid-template-columns:repeat(auto-fill,minmax(13px,1fr));gap:5px;margin:0 0 20px}
-.dot{aspect-ratio:1;border-radius:50%;background:var(--clean);transition:background .25s,opacity .25s,transform .25s}
-.dot.f{background:var(--find)}
-.dot.c{background:var(--crit)}
-.dots.pending .dot{background:var(--clean)}
-.dots.dim .dot{opacity:.12}
-.dots.dim[data-show="clean"] .dot:not(.f):not(.c),
-.dots.dim[data-show="find"] .dot.f,
-.dots.dim[data-show="crit"] .dot.c{opacity:1;transform:scale(1.15)}
-.legend{display:flex;flex-wrap:wrap;gap:10px}
-.legend button{display:inline-flex;align-items:center;gap:9px;font:500 15px var(--body);color:var(--ink);background:transparent;
-  border:2px solid var(--line);border-radius:6px;padding:8px 14px;cursor:pointer}
-.legend button:hover{border-color:var(--ink)}
-.legend button[aria-pressed="true"]{border-color:var(--ink);background:var(--bg)}
-.legend i{width:12px;height:12px;border-radius:50%;display:inline-block}
-.legend .k-clean i{background:var(--clean)}
-.legend .k-find i{background:var(--find)}
-.legend .k-crit i{background:var(--crit)}
-.legend b{font-weight:700}
-.scan .src{margin:18px 0 0;font-size:15px}
+/* text on the left, the swarm's picture on the right */
+.part{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(40px,7vw,120px);padding:16vh 0 10vh}
+.stage{position:sticky;top:0;height:100svh;display:flex;flex-direction:column;padding:9vh 0 5vh}
+.stage .pic{flex:1;min-height:0}
+.stage .cap{padding-top:22px;color:var(--dim);font-size:16px;line-height:1.5;min-height:104px}
+.copy{padding:17vh 0 24vh}
+h2{font-weight:600;font-size:clamp(42px,4.9vw,76px);line-height:1.02;letter-spacing:-.03em}
+.lead{font-size:21px;line-height:1.5;color:var(--dim);max-width:44ch;margin-top:22px}
 
-/* sections */
-section{display:grid;grid-template-columns:200px 1fr;gap:24px 40px;padding:64px 0 0}
-section>h2{font:700 22px/1.2 var(--display);letter-spacing:-.02em;margin:0;position:sticky;top:20px;align-self:start}
-.rows{display:flex;flex-direction:column}
-.job{padding:0 0 36px}
-.job + .job{border-top:1px solid var(--line);padding-top:28px}
-.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px 20px;margin-bottom:12px}
-.job-head h3{font:700 20px/1.3 var(--display);margin:0;letter-spacing:-.01em}
-.job-head span{color:var(--muted);font-size:15px}
-.ledger{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
-.ledger li{display:grid;grid-template-columns:84px 1fr;gap:16px;align-items:baseline}
-.ledger .n{font:800 26px/1 var(--display);letter-spacing:-.03em}
-.ledger .n.q{font-size:20px;color:var(--muted);font-weight:700}
-.ledger p{margin:0;max-width:62ch}
-.entry{padding:0 0 28px;max-width:62ch}
-.entry h3{font:700 20px/1.3 var(--display);margin:0 0 4px;letter-spacing:-.01em}
-.entry .tech{color:var(--muted);font-size:15px;margin:0 0 8px}
-.entry p{margin:0 0 6px}
-.lines p{margin:0 0 8px;max-width:64ch}
-.lines b{font-weight:600}
+.prs{margin-top:28px;border-bottom:1px solid var(--line)}
+details{border-top:1px solid var(--line)}
+summary{list-style:none;cursor:pointer;padding:24px 0;display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:baseline}
+summary::-webkit-details-marker{display:none}
+summary b{font:600 25px/1.25 var(--display);letter-spacing:-.012em}
+summary span{color:var(--dim);font-size:16px}
+summary:hover b,details[open] summary b{color:var(--blue)}
+summary::after{content:"";width:11px;height:11px;border:solid var(--dim);border-width:0 2px 2px 0;transform:rotate(45deg);grid-area:1/2;transition:transform .2s}
+details[open] summary::after{transform:rotate(225deg)}
+details p{margin:0!important}
+details div{padding:0 40px 28px 0;display:grid;gap:12px;color:var(--dim);max-width:60ch}
+details strong{color:var(--fg);font-weight:600}
+details a{color:var(--fg)}
+.org{margin-top:76px}
+.org h3{font-size:clamp(32px,3.1vw,46px);font-weight:600;line-height:1.1;letter-spacing:-.025em}
+.org p{margin-top:12px;color:var(--dim);max-width:50ch}.org>p a{color:var(--fg)}
+.small{margin-top:28px;display:grid;gap:18px}
+.small li{display:grid;gap:1px;padding:3px 0 3px 18px;border-left:2px solid var(--line)}
+.small li:hover,.small li:focus-within{border-color:var(--blue)}
+.small li span{color:var(--dim);font-size:17px}
 
-footer{margin-top:80px;padding:56px 0 64px;border-top:2px solid var(--ink)}
-footer .big{font:800 clamp(26px,5vw,52px)/1.1 var(--display);letter-spacing:-.03em;word-break:break-word}
-footer .big a{text-decoration-thickness:3px}
-footer .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:22px 0 0}
-footer .fine{margin:22px 0 0;color:var(--muted);font-size:15px}
+.proj{padding-top:52px;margin-top:52px;border-top:1px solid var(--line)}
+.proj h3{font-size:clamp(30px,2.9vw,42px);font-weight:600;line-height:1.12;letter-spacing:-.02em}
+.proj p{margin-top:14px;color:var(--dim);max-width:52ch}
+.proj .with{color:var(--fg);font-weight:500}
+.proj .links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:18px;font-weight:500}
+.proj .status{color:var(--amber);font-weight:500;margin-top:6px}
+.todo{margin-top:20px;border-top:1px dashed #56608C}
+.todo li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed #56608C}
+.todo li span{color:var(--amber)}
+.act{display:inline-block;margin-bottom:12px;padding:11px 20px;border:1px solid var(--slate);border-radius:99px;color:var(--fg);font-weight:500;background:#000;text-decoration:none}
+.act:hover{background:var(--fg);color:#000}
+.key{display:grid;gap:3px}.key li::before{content:"";display:inline-block;width:11px;height:11px;margin-right:11px;background:var(--c)}
 
-/* extra CSS touches */
-::selection{background:var(--find);color:#fff}
-h1,h2,h3{text-wrap:balance}
-section{scroll-margin-top:12px}
-html{scrollbar-color:var(--clean) transparent}
+.jobs{padding:18vh 0 8vh}
+.job{display:grid;grid-template-columns:1fr 2fr;gap:24px clamp(40px,7vw,120px);padding:46px 0;border-top:1px solid var(--line)}
+.jobs h2{margin-bottom:62px}
+.job h3{font-size:31px;font-weight:600;line-height:1.15}.job .who{color:var(--dim);margin-top:8px}
+.job ul{display:grid;grid-template-columns:1fr 1fr;gap:34px 50px}
+.job li{color:var(--dim);max-width:32ch}
+.job li b{display:block;font:600 clamp(38px,4vw,58px)/1.1 var(--display);letter-spacing:-.035em;color:var(--fg);margin-bottom:4px}
+.job dl{display:grid;gap:17px}.job dl div{display:grid;grid-template-columns:170px 1fr;gap:20px}
+.job dt{color:var(--dim)}.job dd{font-weight:500}
 
-/* links: underline draws in on hover */
-main a:not(.btn),footer a{text-decoration:none;background:linear-gradient(var(--find),var(--find)) 0 100%/100% 2px no-repeat;
-  transition:background-size .25s ease,color .2s}
-main a:not(.btn):hover,footer a:hover{background-size:100% 100%;color:#fff}
-.bar nav a{background:none}
-.bar .name{background:none}
+.end{min-height:100svh;display:grid;align-content:end;padding:12vh 0 56px}
+.wave{height:36vh}
+.end h2{font-size:clamp(44px,7.4vw,124px)}
+.end .mail{display:inline-block;margin-top:30px;font:500 clamp(20px,2.9vw,42px)/1.2 var(--display);letter-spacing:-.02em;overflow-wrap:anywhere}
+.end .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:34px}
+.end .act{margin:0}
 
-/* buttons: lift and press */
-.btn{transition:transform .15s,background .2s,color .2s,border-color .2s;box-shadow:0 0 0 0 var(--find)}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:3px 3px 0 0 var(--find)}
-.btn:active{transform:translate(0,0);box-shadow:0 0 0 0 var(--find)}
-
-/* work ledger: row lights up on hover or keyboard focus */
-.ledger li{transition:transform .2s;padding:4px 0}
-.ledger li:hover{transform:translateX(6px)}
-.ledger li .n{transition:color .2s}
-.ledger li:hover .n{color:var(--find)}
-
-/* dots: hovering a legend button previews its group without clicking */
-.scan:has(.k-crit:hover) .dots:not(.dim) .dot:not(.c),
-.scan:has(.k-find:hover) .dots:not(.dim) .dot:not(.f),
-.scan:has(.k-clean:hover) .dots:not(.dim) .dot.c,
-.scan:has(.k-clean:hover) .dots:not(.dim) .dot.f{opacity:.18}
-.dot:hover{transform:scale(1.5)}
-
-/* scroll-driven effects, only where the browser supports them */
-@supports (animation-timeline:scroll()){
-  body::before{content:"";position:fixed;inset:0 0 auto 0;height:3px;background:var(--find);
-    transform-origin:0 50%;transform:scaleX(0);z-index:50;animation:progress linear both;animation-timeline:scroll(root)}
-  @keyframes progress{to{transform:scaleX(1)}}
-  .job,.entry{animation:rise linear both;animation-timeline:view();animation-range:entry 0% entry 35%}
-  @keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (max-width:900px){
+  .wrap{width:calc(100% - 44px)}
+  .part{grid-template-columns:1fr;gap:0;padding:7vh 0 4vh}
+  .stage{order:-1;position:relative;height:74svh;padding:0}
+  .copy{padding:34px 0 60px}.tip{display:none}.org{margin-top:60px}
+  .job{grid-template-columns:1fr}
+  h1{font-size:min(16.4vw,31svh)}
 }
-
-@media (max-width:760px){
-  section{grid-template-columns:1fr;gap:18px;padding-top:48px}
-  section>h2{position:static}
-  .bar{flex-wrap:wrap;row-gap:6px}
-  .bar nav{width:100%;justify-content:space-between;gap:12px;font-size:14px}
-  .ledger li{grid-template-columns:70px 1fr;gap:12px}
+@media (max-width:560px){
+  body{font-size:17px}nav .wrap{gap:18px;font-size:16px;padding:22px 0}nav a,nav button{white-space:nowrap}nav button span{display:none}
+  summary b{font-size:22px}.job dl div{grid-template-columns:1fr;gap:0}.job ul{gap:28px 24px}
 }
-@media (prefers-reduced-motion:reduce){
-  *,*::before{transition:none!important;animation:none!important}
-  .ledger li:hover,.btn:hover,.dot:hover{transform:none}
-}
-@media print{#theme,.legend{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}summary::after{transition:none}}
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header class="bar">
-    <a class="name" href="#top">Vyankatesh Rohokale</a>
-    <nav aria-label="Primary">
-      <a href="#work">Work</a>
-      <a href="#research">Research</a>
-      <a href="#projects">Projects</a>
-      <a href="#contact">Contact</a>
-      <button id="theme" aria-label="Toggle light and dark theme" title="Toggle theme">&#9680;</button>
-    </nav>
-  </header>
+<canvas id="swarm" aria-hidden="true"></canvas>
+<nav aria-label="Main"><div class="wrap"><a href="#merged">Merged code</a><a href="#projects">Projects</a><a href="#contact">Contact</a><button id="motion" type="button">Pause motion</button></div></nav>
 
-  <main id="top">
-    <div class="hero">
-      <h1>I build backend systems and measure how AI tooling fails.</h1>
-      <p class="who"><b>Software engineer in Pune, India.</b> I ship Python and Java services on AWS, build LLM features, and run my own studies on AI agent security. Studying Computer Science at Symbiosis International University, and open to internships.</p>
-      <div class="actions">
-        <a class="btn solid" href="mailto:piyushrohokale2525@gmail.com">Email me</a>
-        <a class="btn ghost" href="Vyankatesh_Rohokale_Resume.pdf">Download resume</a>
-        <a class="btn ghost" href="https://github.com/VyankateshRohokale">GitHub</a>
-      </div>
+<main>
+<header class="hero wrap">
+  <h1 id="name" data-shape="0"><span>Vyankatesh</span> <span>Rohokale</span></h1>
+  <div class="low"><p>Backend, cloud and AI engineer in Pune. My fixes are merged at CrowdStrike, Metasploit and Ceph.</p>
+    <div><a href="#merged">See merged code</a><a href="Vyankatesh_Rohokale_Resume.pdf">Resume</a></div></div>
+</header>
 
-      <div class="scan" role="group" aria-labelledby="scan-title">
-        <h2 id="scan-title">I scanned 618 public AI agent skills. Most had something to flag.</h2>
-        <p class="sub">Each dot is one skill from a stratified sample of 387 GitHub repos. A scanner finding is not proof of malice, and risk tracked how much executable code a skill had, not how popular it was.</p>
-        <div class="dots pending" id="dots" aria-hidden="true"></div>
-        <div class="legend" id="legend">
-          <button type="button" class="k-crit" data-k="crit" aria-pressed="false"><i></i><span><b>248</b> high or critical</span></button>
-          <button type="button" class="k-find" data-k="find" aria-pressed="false"><i></i><span><b>145</b> lower-severity findings</span></button>
-          <button type="button" class="k-clean" data-k="clean" aria-pressed="false"><i></i><span><b>225</b> no finding</span></button>
-        </div>
-        <p class="src">63.6% had at least one finding and 40.1% had a high or critical one. <a href="https://vyankatesh.hashnode.dev/i-statically-scanned-618-public-agent-skills-here-s-what-the-scanner-actually-found">Read the write-up</a>. Dot counts are rounded from those percentages.</p>
-      </div>
+<section class="part wrap" id="merged">
+  <div class="copy"><h2>Merged at CrowdStrike, Metasploit and Ceph</h2>
+    <p class="lead">Nine pull requests in December 2026, reviewed and accepted by teams behind leading security, storage and Web of Things software.</p>
+    <div class="org"><h3>CrowdStrike</h3><p>A cybersecurity giant, <a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-gartner-magic-quadrant-for-endpoint-protection/">named a Leader by Gartner</a> in endpoint protection seven times in a row. FalconPy is its official Python SDK.</p>
+    <div class="prs">
+      <details data-pr="8"><summary><b>Every machine's full output, not just page one</b><span>CrowdStrike/falconpy #1546</span></summary><div>
+        <p><strong>The bug.</strong> FalconPy's sample for running one command on many machines printed only the first page of each result, so long output was cut off.</p>
+        <p><strong>The fix.</strong> It now fetches every page for each machine, and closes the sessions only after the last one. It came with nine tests, and four of them fail on the old code.</p><a href="https://github.com/CrowdStrike/falconpy/pull/1546">Read #1546 on GitHub</a></div></details>
+    </div></div>
+    <div class="org"><h3>Metasploit, by Rapid7</h3><p><a href="https://www.metasploit.com/">The world's most used penetration testing framework</a>, built into Kali Linux.</p>
+    <div class="prs">
+      <details data-pr="0"><summary><b>Metasploit reconnects over SSL again</b><span>rapid7/metasploit-payloads #825</span></summary><div>
+        <p><strong>The bug.</strong> After a dropped connection, Python Meterpreter came back over a plain socket. The SSL handler never got a valid session, so it kept retrying.</p>
+        <p><strong>The fix.</strong> The transport now remembers it was using SSL and wraps the new connection again, with support back to Python 2.7. It came with 151 lines of tests.</p><a href="https://github.com/rapid7/metasploit-payloads/pull/825">Read #825 on GitHub</a></div></details>
+      <details data-pr="2"><summary><b>Closed connections noticed at once</b><span>rapid7/metasploit-payloads #826</span></summary><div>
+        <p><strong>The bug.</strong> On Python 3, a check compared bytes with text and was never true. A closed connection was only noticed when the timeout ran out.</p>
+        <p><strong>The fix.</strong> One line, plus two tests. The closed-connection test fails on the old code.</p><a href="https://github.com/rapid7/metasploit-payloads/pull/826">Read #826 on GitHub</a></div></details>
     </div>
-
-    <section id="work">
-      <h2>Work</h2>
-      <div class="rows">
-        <div class="job">
-          <div class="job-head"><h3>Junior Developer, VIVY TECH (USA)</h3><span>Jan 2025 to present, remote</span></div>
-          <ul class="ledger">
-            <li><span class="n">-40%</span><p>API latency, by re-architecting Python backend services into modular microservices.</p></li>
-            <li><span class="n">-30%</span><p>LLM hallucinations, by engineering and iterating production prompts.</p></li>
-            <li><span class="n">2x</span><p>data-processing throughput, by automating manual data workflows in Python.</p></li>
-            <li><span class="n q">Shipped</span><p>AI pipelines and services on AWS (EC2, S3, Lambda) with US-based engineers.</p></li>
-          </ul>
-        </div>
-        <div class="job">
-          <div class="job-head"><h3>Full-Stack Engineering Intern, MHTECHIN</h3><span>May to Jul 2025</span></div>
-          <ul class="ledger">
-            <li><span class="n">+40%</span><p>task execution speed across multiple teams, with internal tools in Python (Flask) and Java.</p></li>
-            <li><span class="n">10+ h</span><p>saved per developer each week by automating repetitive tasks with Python scripts.</p></li>
-            <li><span class="n">-60%</span><p>deployment issues, by introducing Docker-based rollouts and GitHub Actions CI/CD improvements.</p></li>
-            <li><span class="n">-35%</span><p>support queries, with Tkinter desktop tools for non-technical staff.</p></li>
-          </ul>
-        </div>
-        <div class="job">
-          <div class="job-head"><h3>Open Source, Metasploit and Eclipse Thingweb</h3><span>Dec 2026</span></div>
-          <ul class="ledger">
-            <li><span class="n">Merged</span><p><a href="https://github.com/rapid7/metasploit-payloads/pull/825">PR #825</a> in rapid7/metasploit-payloads (2,000+ stars): the Python Meterpreter TCP transport reconnected without SSL after a dropped connection, so SSL handlers never got a valid session. Fixed it, with 151 lines of unit tests, across Python 2.7 and 3.3 to 3.5.</p></li>
-            <li><span class="n">Merged</span><p><a href="https://github.com/rapid7/metasploit-payloads/pull/826">PR #826</a>: on Python 3 the closed-connection check compared bytes to a string and never fired, so a closed peer was noticed only at timeout. One-line fix plus regression tests.</p></li>
-            <li><span class="n">Merged</span><p><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">PR #108</a> in eclipse-thingweb/td-tools: prerequisites and clone steps for the code generator README.</p></li>
-            <li><span class="n q">Submitted</span><p>earlier pull requests to <a href="https://github.com/numpy/numpy/pull/27396">NumPy</a>, <a href="https://github.com/TheAlgorithms/Java/pull/5655">TheAlgorithms/Java</a> and <a href="https://github.com/TheAlgorithms/C/pull/1425">TheAlgorithms/C</a>, not merged.</p></li>
-            <li><span class="n q">Open</span><p>now: a bug fix in <a href="https://github.com/PyAr/pyafipws/pull/170">PyAr/pyafipws</a> and a delete-expense feature in <a href="https://github.com/Iamstanlee/expense_bud/pull/12">Expense Bud</a>.</p></li>
-          </ul>
-      </div>
-    </section>
-
-    <section id="research">
-      <h2>Research</h2>
-      <div class="rows">
-        <div class="entry">
-          <h3>Static analysis of 618 public AI agent skills</h3>
-          <p>The scan above. A high risk score is not the same as malicious: it followed executable code, not stars (Spearman rho 0.01).</p>
-          <p><a href="https://vyankatesh.hashnode.dev/i-statically-scanned-618-public-agent-skills-here-s-what-the-scanner-actually-found">Read on Hashnode</a></p>
-        </div>
-        <div class="entry">
-          <h3>Are AI-assisted commits reverted more often?</h3>
-          <p>A matched study of 663 commit pairs across 378 public repos. The honest result was a null with low statistical power, so I documented the limits and how large a conclusive study would need to be.</p>
-          <p><a href="https://vyankatesh.hashnode.dev/are-ai-assisted-commits-reverted-more-often-i-checked-663-matched-pairs-the-honest-answer-is-can-t-tell">Read on Hashnode</a></p>
-        </div>
-        <p class="fine" style="color:var(--muted);font-size:15px;margin:0">Independent write-ups, not peer reviewed. More at <a href="https://vyankatesh.hashnode.dev">vyankatesh.hashnode.dev</a>.</p>
-      </div>
-    </section>
-
-    <section id="projects">
-      <h2>Projects</h2>
-      <div class="rows">
-        <div class="entry">
-          <h3>Clau, AI financial advisory chatbot</h3>
-          <p class="tech">Angular, TypeScript, FastAPI, Python, Gemini API, Vercel</p>
-          <p>A full-stack advisor chat app with chat, dashboard and insights views. Angular front end, FastAPI back end on the Gemini API.</p>
-          <p><a href="https://financialadvisorychatbot.vercel.app">Live demo</a> and code: <a href="https://github.com/VyankateshRohokale/financialadvisorychatbot">front end</a>, <a href="https://github.com/VyankateshRohokale/Clau_AI_backend">back end</a></p>
-        </div>
-        <div class="entry">
-          <h3>GenAI Chat Application</h3>
-          <p class="tech">Python, LangChain, Docker, AWS EC2, Azure Web Apps</p>
-          <p>A LangChain chat app containerized with Docker and deployed on both AWS EC2 and Azure Web Apps.</p>
-        </div>
-        <div class="entry">
-          <h3>ShieldX Antivirus</h3>
-          <p class="tech">Python, Tkinter, multithreading</p>
-          <p>A desktop file scanner with multithreaded scanning and a quarantine feature. <a href="https://github.com/VyankateshRohokale/SheildX">Code on GitHub</a></p>
-        </div>
-      </div>
-    </section>
-
-    <section id="skills">
-      <h2>Skills</h2>
-      <div class="lines">
-        <p><b>Languages</b> Python, Java, JavaScript, TypeScript, SQL, C++, C, C#, Bash</p>
-        <p><b>Backend and web</b> Flask, FastAPI, Spring Boot, REST APIs, microservices, Angular</p>
-        <p><b>Cloud and DevOps</b> AWS (EC2, S3, Lambda), Azure Web Apps, Docker, GitHub Actions, CI/CD, Git</p>
-        <p><b>Databases</b> MySQL, PostgreSQL</p>
-        <p><b>AI and ML</b> LangChain, LLM integration, prompt engineering</p>
-        <p><b>Core CS</b> Data structures and algorithms, operating systems, OOP, distributed systems</p>
-      </div>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <div class="lines">
-        <p><b>B.Tech, Computer Science</b> Symbiosis International University, Aug 2026 to May 2029</p>
-        <p><b>Diploma, Computer Engineering</b> CSMSS Chh. Shahu College of Polytechnic, Jul 2023 to Jul 2026</p>
-        <p><b>Certifications</b> AWS Certified Cloud Practitioner (2025). Deloitte AI Virtual Experience (2025).</p>
-      </div>
-    </section>
-  </main>
-
-  <footer id="contact">
-    <div class="big"><a href="mailto:piyushrohokale2525@gmail.com">piyushrohokale2525@gmail.com</a></div>
-    <div class="actions" style="margin:20px 0 0"><button type="button" class="btn ghost" id="copy" style="background:transparent;color:inherit;font-family:inherit;cursor:pointer">Copy email address</button><span id="copied" role="status" style="align-self:center;color:var(--muted);font-size:15px"></span></div>
-    <div class="links">
-      <a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7/">LinkedIn</a>
-      <a href="https://github.com/VyankateshRohokale">GitHub</a>
-      <a href="https://vyankatesh.hashnode.dev">Blog</a>
-      <a href="https://leetcode.com/u/Vyankateshrohokale2525">LeetCode</a>
-      <a href="https://www.codechef.com/users/vyankatesh9111">CodeChef</a>
-      <a href="Vyankatesh_Rohokale_Resume.pdf">Resume (PDF)</a>
+    <ul class="small">
+      <li data-pr="5"><a href="https://github.com/rapid7/metasploit-framework/pull/22297">rapid7/metasploit-framework #22297</a><span>Fixed and extended the hashdump docs</span></li>
+      <li data-pr="6"><a href="https://github.com/rapid7/metasploit-framework/pull/22270">rapid7/metasploit-framework #22270</a><span>Corrected an option name across eight docs pages</span></li></ul></div>
+    <div class="org"><h3>Ceph</h3><p>Storage that Bloomberg and DigitalOcean run on, with <a href="https://www.linuxfoundation.org/press/ceph-the-default-choice-of-enterprise-storage-for-mission-critical-workloads-expands-yearly-event-and-welcomes-digitalocean-as-newest-member">about an exabyte of data</a> reported by its users. My fix is in Teuthology, the framework that tests it.</p>
+    <div class="prs">
+      <details data-pr="3"><summary><b>Quiet commands stay out of Ceph's logs</b><span>ceph/teuthology #2301</span></summary><div>
+        <p><strong>The bug.</strong> Quiet mode in Ceph's test framework hid a command's output, but still wrote the command itself to the debug log.</p>
+        <p><strong>The fix.</strong> The setting now reaches the process that does the logging. Two tests cover both cases.</p><a href="https://github.com/ceph/teuthology/pull/2301">Read #2301 on GitHub</a></div></details>
+    </div></div>
+    <div class="org"><h3>Eclipse Thingweb</h3><p>Home of <a href="https://github.com/eclipse-thingweb/node-wot">the reference implementation</a> of the Web of Things, the W3C standard for connecting devices.</p>
+    <div class="prs">
+      <details data-pr="1"><summary><b>URL templates for Web of Things clients</b><span>eclipse-thingweb/wotpy #77</span></summary><div>
+        <p><strong>The gap.</strong> Device addresses with variables in them, like /sensor{?id}, were sent without being filled in.</p>
+        <p><strong>The change.</strong> RFC 6570 template expansion for property, action and event calls. It is 601 lines, and 369 of them are tests.</p><a href="https://github.com/eclipse-thingweb/wotpy/pull/77">Read #77 on GitHub</a></div></details>
     </div>
-    <p class="fine">Pune, India. Replies within a day or two.</p>
-  </footer>
-</div>
+    <ul class="small">
+      <li data-pr="4"><a href="https://github.com/eclipse-thingweb/td-tools/pull/110">eclipse-thingweb/td-tools #110</a><span>Exported the protocol detection helpers, with tests</span></li>
+      <li data-pr="7"><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">eclipse-thingweb/td-tools #108</a><span>Setup steps for the code generator</span></li></ul></div>
+    <div class="org"><h3>Credited by name</h3>
+    <ul class="small">
+      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy</a><span>Thanked by the maintainer in the update that takes my fix to the main branch</span></li>
+      <li><a href="https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin">Rapid7's Metasploit Wrap-Up</a><span>Named in the weekly release notes for the hashdump docs</span></li>
+      <li><a href="https://github.com/lagunamanuel/logsentry/releases/tag/v1.6.3">LogSentry 1.6.3</a><span>Thanked for reporting failed SSH logins being counted twice, and testing the fix</span></li></ul></div>
+  </div>
+  <div class="stage"><div class="pic" data-shape="1"></div><p class="cap" id="prcap">Each strand is one of the nine pull requests, joining the project it was merged into.<span class="tip"> Point at or open one in the list to light it up.</span></p></div>
+</section>
+
+<section class="part wrap" id="projects">
+  <div class="copy"><h2>What I'm building</h2>
+    <article class="proj"><h3>Loadweir</h3><p class="status">In progress</p>
+      <p>A load balancer that checks its servers' health, adds or removes them as traffic changes, and routes around the ones that freeze.</p><p class="with">Go, Docker, Prometheus, k6</p>
+      <ul class="todo"><li>Benchmark results <span>Coming soon</span></li><li>Live demo <span>Coming soon</span></li><li>Source code <span>Coming soon</span></li></ul></article>
+    <article class="proj"><h3>AI incident investigator</h3><p class="status">Up next</p>
+      <p>Reads Loadweir's logs and metrics after a failure, names the likely cause and shows its evidence. I will test it on faults I cause on purpose.</p><p class="with">Python, LLM tool use, evaluation</p>
+      <ul class="todo"><li>Accuracy on unseen faults <span>Coming soon</span></li><li>Live demo <span>Coming soon</span></li><li>Source code <span>Coming soon</span></li></ul></article>
+    <article class="proj"><h3>watchmend and sponsorcheck</h3>
+      <p>Two command-line tools for Debian packagers. One repairs the files that track new upstream releases. The other runs 27 checks on a package before a sponsor sees it.</p><p class="with">Python standard library only, 149 tests</p>
+      <div class="links"><a href="https://github.com/VyankateshRohokale/watchmend">watchmend code</a><a href="https://github.com/VyankateshRohokale/sponsorcheck">sponsorcheck code</a></div></article>
+    <article class="proj"><h3>Clau</h3>
+      <p class="status">Chat replies are being repaired</p>
+      <p>A financial advice chatbot with retries, timeouts and automatic disclaimers around the Gemini API.</p><p class="with">Angular, TypeScript, FastAPI</p>
+      <div class="links"><a href="https://financialadvisorychatbot.vercel.app">Visit Clau</a><a href="https://github.com/VyankateshRohokale/financialadvisorychatbot">Clau code</a></div></article>
+  </div>
+  <div class="stage"><div class="pic" data-shape="2"></div><div class="cap"><button class="act" id="freeze" type="button">Freeze the middle server</button><p id="lbcap" role="status">A sketch of Loadweir: one stream of requests, three servers.</p></div></div>
+</section>
+
+<section class="part wrap" id="research">
+  <div class="copy"><h2>I scanned 618 AI agent skills. 40% had serious findings.</h2>
+    <p class="lead">The skills came from 387 public GitHub repos. A finding is a scanner's warning, not proof of an attack.</p>
+    <p style="margin-top:22px"><a style="font-weight:500" href="https://vyankatesh.hashnode.dev/i-statically-scanned-618-public-agent-skills-here-s-what-the-scanner-actually-found">Read the skills study</a></p>
+    <article class="proj"><h3>Are AI-assisted commits reverted more often?</h3><p>I compared 663 matched pairs of commits across 378 repos. The honest answer is that this sample is too small to tell.</p><div class="links"><a href="https://vyankatesh.hashnode.dev/are-ai-assisted-commits-reverted-more-often-i-checked-663-matched-pairs-the-honest-answer-is-can-t-tell">Read the commit study</a></div></article>
+    <p class="lead" style="font-size:17px">Both are independent studies and are not peer reviewed.</p>
+  </div>
+  <div class="stage"><div class="pic" data-shape="3"></div><div class="cap"><ul class="key"><li style="--c:var(--hot)">About 248 with high or critical findings</li><li style="--c:var(--amber)">About 145 with lesser findings</li><li style="--c:var(--slate)">About 225 with none</li></ul></div></div>
+</section>
+
+<section class="jobs wrap" id="work"><h2>Work and background</h2>
+  <article class="job"><div><h3>VIVY TECH</h3><p class="who">Junior Developer<br>January 2025 to present<br>Remote, with a US team<br>Joined as roughly the fifth engineer</p></div>
+    <ul><li><b>40%</b>lower API latency after splitting services up</li><li><b>30%</b>fewer LLM hallucinations from better prompts</li><li><b>2x</b>data throughput by automating manual steps</li><li><b>AWS</b>AI pipelines shipped on EC2, S3 and Lambda</li></ul></article>
+  <article class="job"><div><h3>MHTECHIN</h3><p class="who">Full-stack engineering intern<br>May to July 2025</p></div>
+    <ul><li><b>60%</b>fewer deployment issues with Docker and CI</li><li><b>40%</b>faster tasks using new internal tools</li></ul></article>
+  <article class="job"><div><h3>Skills</h3></div><dl>
+    <div><dt>Languages</dt><dd>Python, Java, JavaScript, TypeScript, SQL, C, C++, C#, Bash</dd></div>
+    <div><dt>Backend and web</dt><dd>FastAPI, Flask, Spring Boot, REST APIs, microservices, Angular, MySQL, PostgreSQL</dd></div>
+    <div><dt>Cloud and systems</dt><dd>AWS, Azure Web Apps, Docker, GitHub Actions, Linux, TCP sockets, TLS</dd></div>
+    <div><dt>AI</dt><dd>LLM integration, prompt engineering, LangChain</dd></div>
+    <div><dt>Learning now</dt><dd>Go, load balancing, Prometheus, k6, LLM evaluation</dd></div></dl></article>
+  <article class="job"><div><h3>Education</h3></div><dl>
+    <div><dt>2026 to 2029</dt><dd>B.Tech, Computer Science, Symbiosis International University</dd></div>
+    <div><dt>2023 to 2026</dt><dd>Diploma, Computer Engineering, CSMSS Chh. Shahu College of Polytechnic</dd></div>
+    <div><dt>2025</dt><dd>AWS Certified Cloud Practitioner</dd></div>
+    <div><dt>2025</dt><dd>Deloitte AI Virtual Experience Certificate</dd></div></dl></article>
+</section>
+
+<section class="end wrap" id="contact"><div class="wave" data-shape="4"></div>
+  <h2>Have something that breaks?</h2>
+  <div><a class="mail" href="mailto:piyushrohokale2525@gmail.com">piyushrohokale2525@gmail.com</a></div>
+  <div class="row"><button class="act" id="copy" type="button">Copy email address</button><a href="Vyankatesh_Rohokale_Resume.pdf">Resume</a><a href="https://github.com/VyankateshRohokale">GitHub</a><a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7">LinkedIn</a><span style="color:var(--dim)">Looking for software engineering and AI internships</span></div>
+</section>
+</main>
+
+<script id="vs" type="x-shader/x-vertex">#version 300 es
+precision highp float;
+in vec4 aR;      // four random numbers per particle
+in vec2 aName;   // where it sits in the name, in px from the h1's corner
+in vec2 aCell;   // which of the 618 skills it belongs to, and that skill's severity
+uniform vec2 uRes; uniform float uDpr,uT,uTm,uS,uIntro,uHi,uOut,uFrozen,uCols;
+uniform vec4 uBox[5];   // centre x,y and half size of each picture, in px
+uniform vec2 uMouse; uniform vec3 uShock; uniform float uPush;
+out vec4 vC;
+const vec3 W=vec3(.90,.93,1.),B=vec3(.36,.50,1.),HOT=vec3(1.,.34,.18),AMB=vec3(1.,.68,.22),SL=vec3(.27,.33,.58);
+const float PI=3.14159265;
+float ease(float a,float b,float x){return smoothstep(a,b,x);}
+
+void shape(int k,out vec2 p,out vec4 c,out float sz){
+  vec4 b=uBox[k]; sz=1.6;
+  if(k==0){ p=b.xy-b.zw+aName; p+=vec2(sin(uT*.9+aR.x*40.),cos(uT*.8+aR.y*40.))*.7; sz=2.35; c=vec4(mix(W,B,aR.w*aR.w*.75),.8+.2*aR.z); return; }
+  if(k==1){ // nine branches joining main
+    float n=floor(aR.x*13.), pr=n-4.; float y=fract(aR.y+uT*(.028+.018*aR.w))*2.-1.; float off=0.,mg=-2.;
+    if(pr>=0.){ mg=-.74+pr*.19; float side=mod(pr,2.)<.5?-1.:1.; off=side*(.30+.62*fract(pr*.37+.02)); }
+    float on=1.-ease(mg-.42,mg,y);
+    vec2 j=(aR.zw-.5); float th=pr>=0.&&y<mg?.022:.03+.012*floor((y+.93)/.19)*step(-.95,y);
+    p=vec2(off*on+j.x*th*(1.+2.*pow(abs(j.y)*2.,6.)),y);
+    vec3 col=pr>=0.&&y<mg?mix(B,W,aR.w*.35):mix(W,B,aR.w*.3); float a=pr>=0.&&y<mg?.7:.3;
+    if(uHi>=0.){ if(pr==uHi){a=1.;sz=2.6;col=mix(B,W,.45+.4*step(mg,y));} else a=.13; }
+    if(pr>=0.&&aR.z<.07){ float an=aR.w*2.*PI, r=(uHi==pr?17.:9.)*sqrt(aR.y); p=b.xy+vec2(0.,mg)*b.zw+vec2(cos(an),sin(an))*r; c=vec4(W,uHi<0.||uHi==pr?.8:.12); return; }
+    c=vec4(col,a*ease(-1.,-.86,y)*(1.-ease(.86,1.,y))); p=b.xy+p*b.zw; return; }
+  if(k==2){ // one stream, three servers
+    float ln=floor(aR.x*3.)-1.; bool mid=abs(ln)<.5; float t=mid?uTm:uT;
+    if(aR.z<.2){ vec2 q; float e=aR.y*4.,f=fract(e)*2.-1.; q=e<1.?vec2(f,-1.):e<2.?vec2(1.,f):e<3.?vec2(f,1.):vec2(-1.,f);
+      float r=min(b.z*.2,54.); p=b.xy+vec2(ln*.68,.32)*b.zw+q*(r+(aR.w-.5)*5.); c=vec4(mid?mix(W,HOT,uFrozen):W,mid?.75-.35*uOut:.75); return; }
+    float y=fract(aR.y+t*(.10+.05*aR.w))*2.-1.;
+    float to=mid?mix(ln,(aR.w<.5?-1.:1.),uOut):ln;
+    float g=(aR.z-.6)*2.5; g*=abs(g);
+    float x=to*.68*ease(-.62,-.08,y); float th=mix(.12,.075,ease(-.6,-.1,y));
+    p=b.xy+vec2(x+g*th*.55,y)*b.zw;
+    float hot=mid?uFrozen*(1.-uOut):0.;
+    c=vec4(mix(mix(W,B,.25+.6*aR.w),HOT,hot),(.62+.3*hot)*ease(-1.,-.88,y)*(1.-ease(.85,1.,y))); return; }
+  if(k==3){ // 618 skills
+    float cols=uCols,rows=ceil(618./cols); vec2 g=vec2(mod(aCell.x,cols),floor(aCell.x/cols));
+    float s=min(b.z*2./cols,b.w*2./rows); vec2 o=vec2(cols,rows)*s*.5;
+    p=b.xy-o+(g+.5+(aR.xy-.5)*.62)*s; float tw=.5+.5*sin(uT*1.3+aCell.x*2.4);
+    c=aCell.y>1.5?vec4(HOT,.55+.4*tw):aCell.y>.5?vec4(AMB,.5+.2*tw):vec4(SL,.6); sz=1.7; return; }
+  // everything becomes one line
+  float x=aR.x*2.-1.; float en=(1.-x*x); float w=sin(x*7.-uT*1.1)*.36+sin(x*17.+uT*1.7)*.13+sin(x*3.+uT*.5)*.3;
+  float s=(aR.y-.5)*2.; p=b.xy+vec2(x*uRes.x*.5/b.z*1.02,w*en+s*abs(s)*s*.5*en*(.4+.6*sin(x*5.+uT*.6)))*b.zw; c=vec4(mix(W,B,aR.w),.5);
+}
+void main(){
+  float s=clamp(uS,0.,4.); int k=int(min(floor(s),3.)); float f=s-float(k);
+  vec2 a,b; vec4 ca,cb; float sa,sb; shape(k,a,ca,sa); shape(k+1,b,cb,sb);
+  float m=ease(0.,1.,clamp(f*1.55-aR.w*.55,0.,1.));
+  vec2 p=mix(a,b,m); float mess=sin(PI*m);
+  p+=mess*vec2(sin(p.y*.006+uT*.6+aR.x*5.),cos(p.x*.006-uT*.5+aR.y*5.))*uRes.y*.085;
+  vec4 c=mix(ca,cb,m); float sz=mix(sa,sb,m);
+  if(uIntro<1.){ float i=ease(0.,1.,clamp(uIntro*1.7-aR.w*.7,0.,1.)); vec2 q=vec2(uRes.x*(aR.x*1.5-.25),uRes.y*(.5+.42*sin(aR.x*9.+aR.y*1.4)*aR.z)); p=mix(q,p,i); c.a*=.25+.75*i; }
+  // cursor pushes particles away, a click sends a shock through them
+  vec2 d=p-uMouse; float r=length(d)+.001, h=exp(-r*r/6000.)*uPush; p+=d/r*h*50.; float heat=h;
+  vec2 e=p-uShock.xy; float er=length(e)+.001, ring=exp(-pow((er-uShock.z*900.)/70.,2.))*exp(-uShock.z*2.2); p+=e/er*ring*90.; heat+=ring;
+  c.rgb=mix(c.rgb,HOT,clamp(heat*1.15,0.,.95));
+  gl_Position=vec4(p.x/uRes.x*2.-1.,1.-p.y/uRes.y*2.,0.,1.); gl_PointSize=sz*uDpr*mix(.62,1.,smoothstep(380.,1000.,uRes.x))*(.8+.55*aR.z); vC=c;
+}</script>
+<script id="fs" type="x-shader/x-fragment">#version 300 es
+precision mediump float; in vec4 vC; out vec4 o;
+void main(){ float d=length(gl_PointCoord-.5); float a=vC.a*smoothstep(.5,.28,d); o=vec4(vC.rgb*a,a); }</script>
 
 <script>
-(function(){
-  /* theme */
-  var root=document.documentElement,btn=document.getElementById('theme');
-  try{var t=localStorage.getItem('theme');if(t)root.setAttribute('data-theme',t)}catch(e){}
-  btn.addEventListener('click',function(){
-    var dark=root.getAttribute('data-theme')==='dark'||(!root.getAttribute('data-theme')&&matchMedia('(prefers-color-scheme: dark)').matches);
-    var next=dark?'light':'dark';root.setAttribute('data-theme',next);
-    try{localStorage.setItem('theme',next)}catch(e){}
-  });
+const $=id=>document.getElementById(id);
+(async()=>{
+const cv=$('swarm'),gl=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});
+const nogl=()=>{$('motion').remove();$('freeze').remove();document.querySelectorAll('.stage .pic,.wave').forEach(e=>e.style.display='none')};
+if(!gl)return nogl();
+const P=gl.createProgram();
+for(const [t,id] of [[gl.VERTEX_SHADER,'vs'],[gl.FRAGMENT_SHADER,'fs']]){const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(s));return nogl()}gl.attachShader(P,s)}
+gl.linkProgram(P);if(!gl.getProgramParameter(P,gl.LINK_STATUS)){console.error(gl.getProgramInfoLog(P));return nogl()}
+gl.useProgram(P);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);
+const U=new Proxy({},{get:(o,k)=>o[k]??=gl.getUniformLocation(P,k)});
 
-  /* in-page links: scroll directly so they work even where #anchors are blocked */
-  document.addEventListener('click',function(e){
-    var a=e.target.closest('a[href^="#"]');if(!a)return;
-    var id=a.getAttribute('href').slice(1),el=id?document.getElementById(id):document.body;if(!el)return;
-    e.preventDefault();
-    var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
-    el.scrollIntoView({behavior:rm?'auto':'smooth',block:'start'});
-    try{history.replaceState(null,'','#'+id)}catch(x){}
-  });
+const N=innerWidth<700?26000:70000;
+/* same shuffled severities on every visit */
+let seed=618;const rnd=()=>(seed=seed*16807%2147483647)/2147483647;
+const sev=[...Array(248).fill(2),...Array(145).fill(1),...Array(225).fill(0)];
+for(let i=617;i;i--){const j=Math.floor(rnd()*(i+1));[sev[i],sev[j]]=[sev[j],sev[i]]}
+const R=new Float32Array(N*4).map(rnd),C=new Float32Array(N*2);for(let i=0;i<N;i++){C[i*2]=i%618;C[i*2+1]=sev[i%618]}
+const buf=(name,data,n)=>{const b=gl.createBuffer(),l=gl.getAttribLocation(P,name);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,0,0);return b};
+buf('aR',R,4);buf('aCell',C,2);const nameBuf=buf('aName',new Float32Array(N*2),2);
 
-  /* copy email */
-  var cb=document.getElementById('copy'),msg=document.getElementById('copied'),mail='piyushrohokale2525@gmail.com';
-  cb.addEventListener('click',function(){
-    function ok(){msg.textContent='Copied';setTimeout(function(){msg.textContent=''},2000)}
-    function fallback(){var t=document.createElement('textarea');t.value=mail;document.body.appendChild(t);t.select();
-      try{document.execCommand('copy');ok()}catch(x){msg.textContent=mail}document.body.removeChild(t)}
-    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(mail).then(ok,fallback)}else{fallback()}
-  });
+await Promise.race([document.fonts.load('800 100px "Funnel Display"'),new Promise(r=>setTimeout(r,2500))]);
+document.documentElement.classList.add('gl');
 
-  /* 618 skills: 248 high/critical, 145 other findings, 225 none */
-  var TOTAL=618,CRIT=248,FIND=145,dots=document.getElementById('dots'),frag=document.createDocumentFragment(),cells=[];
-  for(var i=0;i<TOTAL;i++){var d=document.createElement('span');d.className='dot'+(i<CRIT?' c':i<CRIT+FIND?' f':'');frag.appendChild(d);cells.push(d)}
-  dots.appendChild(frag);
+const h1=$('name');let W,H,dpr;
+function sampleName(){
+  const b=h1.getBoundingClientRect(),st=getComputedStyle(h1),q=2,c=document.createElement('canvas'),x=c.getContext('2d',{willReadFrequently:true});
+  c.width=b.width*q;c.height=(b.height+60)*q;x.scale(q,q);x.font=`800 ${st.fontSize} ${st.fontFamily}`;x.letterSpacing=st.letterSpacing;x.textBaseline='alphabetic';
+  const fs=parseFloat(st.fontSize);
+  for(const s of h1.children){const r=s.getBoundingClientRect(),m=x.measureText(s.textContent),asc=m.fontBoundingBoxAscent,des=m.fontBoundingBoxDescent;x.fillText(s.textContent,r.left-b.left,r.top-b.top+(r.height-asc-des)/2+asc)}
+  const d=x.getImageData(0,0,c.width,c.height).data,on=[];for(let i=3;i<d.length;i+=4)if(d[i]>128)on.push(i>>2);
+  const out=new Float32Array(N*2);for(let i=0;i<N;i++){const p=on[Math.floor((i+Math.random())/N*on.length)]||0;out[i*2]=(p%c.width+Math.random())/q;out[i*2+1]=(Math.floor(p/c.width)+Math.random())/q}
+  /* neighbours in the name should not be neighbours elsewhere: ids are already random via aR */
+  gl.bindBuffer(gl.ARRAY_BUFFER,nameBuf);gl.bufferData(gl.ARRAY_BUFFER,out,gl.STATIC_DRAW);
+}
+const stages=[...document.querySelectorAll('[data-shape]')].sort((a,b)=>a.dataset.shape-b.dataset.shape),box=new Float32Array(20);
+let pageW=0;
+function size(){W=innerWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;gl.viewport(0,0,cv.width,cv.height);if(W!==pageW){pageW=W;sampleName()}dirty=true}
+function measure(){
+  let s=0;stages.forEach((e,i)=>{const r=e.getBoundingClientRect();box.set([r.left+r.width/2,r.top+r.height/2,r.width/2,r.height/2],i*4);
+    if(i){const top=(e.closest('.part')||e).getBoundingClientRect().top;s+=Math.max(0,Math.min(1,(H*.92-top)/(H*.8)))}});
+  return s;
+}
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+let run=!calm,dirty=true,T=20,Tm=20,intro=calm?1:0,last=0,S=null,hi=-1,mouse=[-999,-999],push=0,shock=[0,0,9],frozen=0,out=0,state='ok',since=0;
 
-  /* one scan sweep on load; static if reduced motion */
-  var still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if(still){dots.classList.remove('pending')}
-  else{
-    cells.forEach(function(c,i){c.style.transitionDelay=(i*1.6)+'ms'});
-    requestAnimationFrame(function(){requestAnimationFrame(function(){dots.classList.remove('pending')})});
-    setTimeout(function(){cells.forEach(function(c){c.style.transitionDelay=''})},1800);
+const btn=$('motion');const label=()=>btn.innerHTML=(run?'Pause':'Play')+'<span>&nbsp;motion</span>';label();
+btn.onclick=()=>{run=!run;intro=1;label();dirty=true};
+addEventListener('pointermove',e=>{if(e.pointerType==='mouse'){mouse=[e.clientX,e.clientY];push=1;dirty=true}});
+document.documentElement.addEventListener('pointerleave',()=>push=0);
+addEventListener('pointerdown',e=>{if(run)shock=[e.clientX,e.clientY,0]});
+addEventListener('scroll',()=>dirty=true,{passive:true});addEventListener('resize',size);
+
+/* list and picture stay in step */
+const rows=[...document.querySelectorAll('[data-pr]')],opened=()=>{const o=document.querySelector('details[open]');return o?+o.dataset.pr:-1};
+rows.forEach(r=>{const on=()=>{hi=+r.dataset.pr;dirty=true},off=()=>{hi=opened();dirty=true};r.addEventListener('pointerenter',on);r.addEventListener('pointerleave',off);r.addEventListener('focusin',on);r.addEventListener('focusout',off);
+  r.addEventListener('toggle',()=>{if(r.open)rows.forEach(o=>o!==r&&(o.open=false));hi=r.open?+r.dataset.pr:opened();dirty=true})});
+
+const say=t=>$('lbcap').textContent=t;
+$('freeze').onclick=()=>{
+  if(state==='ok'){state='frozen';since=0;$('freeze').textContent='Fix the middle server';say('The middle server stopped answering. Its requests are stuck.');if(!run){state='out';frozen=out=1;say('The middle server is out. Its requests go to the other two.')}}
+  else{state='ok';$('freeze').textContent='Freeze the middle server';say('It is healthy again and taking its share.');if(!run)frozen=out=0}
+  dirty=true;
+};
+
+size();
+function frame(now){
+  requestAnimationFrame(frame);
+  const dt=Math.min(.05,(now-last)/1000);last=now;
+  if(document.hidden||(!run&&!dirty))return;dirty=false;
+  if(run){
+    T+=dt;if(state!=='frozen')Tm+=dt;intro=Math.min(1,intro+dt/2.6);shock[2]+=dt;
+    if(state==='frozen'&&(since+=dt)>2){state='out';say('No answer for 2 seconds, so its requests now go to the other two.')}
+    const go=(v,to,k)=>v+(to-v)*Math.min(1,dt*k);frozen=go(frozen,state==='ok'?0:1,7);out=go(out,state==='out'?1:0,3.2);
   }
-
-  /* legend filter */
-  var legend=document.getElementById('legend');
-  legend.addEventListener('click',function(e){
-    var b=e.target.closest('button');if(!b)return;
-    var on=b.getAttribute('aria-pressed')==='true';
-    [].forEach.call(legend.querySelectorAll('button'),function(x){x.setAttribute('aria-pressed','false')});
-    if(on){dots.classList.remove('dim');dots.removeAttribute('data-show')}
-    else{b.setAttribute('aria-pressed','true');dots.classList.add('dim');dots.setAttribute('data-show',b.dataset.k)}
-  });
+  const want=measure();S=S===null||!run?want:S+(want-S)*Math.min(1,dt*7);
+  gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);
+  gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uDpr,dpr);gl.uniform1f(U.uT,T);gl.uniform1f(U.uTm,Tm);gl.uniform1f(U.uS,S);gl.uniform1f(U.uIntro,intro);gl.uniform1f(U.uHi,hi);
+  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform4fv(U['uBox[0]'],box);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
+  gl.uniform1f(U.uCols,Math.max(12,Math.round(Math.sqrt(618*box[14]/box[15]))));
+  gl.drawArrays(gl.POINTS,0,N);
+}
+requestAnimationFrame(t=>{last=t;frame(t)});
+cv.addEventListener('webglcontextlost',()=>{document.documentElement.classList.remove('gl');nogl()});
 })();
+
+$('copy').onclick=async e=>{const b=e.currentTarget,m='piyushrohokale2525@gmail.com';let ok=true;
+  try{await navigator.clipboard.writeText(m)}catch{const t=document.createElement('textarea');t.value=m;document.body.append(t);t.select();ok=document.execCommand('copy');t.remove()}
+  b.textContent=ok?'Email address copied':'Select the address above to copy it';setTimeout(()=>b.textContent='Copy email address',2200)};
 </script>
 </body>
 </html>
