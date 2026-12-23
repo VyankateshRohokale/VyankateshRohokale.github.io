@@ -196,9 +196,9 @@ nav,main{transition:opacity .35s}
       <p class="note">Median results, measured on one laptop. <a href="https://github.com/VyankateshRohokale/loadweir#benchmarks">See how I tested it</a></p>
       <div class="links"><a href="https://loadweir.onrender.com/_loadweir/">Live demo</a><a href="https://github.com/VyankateshRohokale/loadweir">Loadweir code</a></div>
       <p class="note">The demo can take a minute to wake up.</p></article>
-    <article class="proj"><h3>Weirwatch</h3><p class="status">In progress</p>
-      <p>An AI incident investigator. It reads Loadweir's logs and metrics after a failure, names the likely cause and shows its evidence. I made 72 incidents with known causes to test it on.</p><p class="with">Python, LLM tool use, evaluation</p>
-      <ul class="todo"><li>Accuracy with a real AI model <span>Coming soon</span></li><li>Live demo <span>Coming soon</span></li><li>Source code <span>Coming soon</span></li></ul></article>
+    <article class="proj"><h3>Weirwatch</h3>
+      <p>An incident investigator for Loadweir. It reads the logs and metrics after a failure, names the likely cause and shows its evidence. It works with fixed rules, or with an AI agent I wrote from scratch. On 45 simulated incidents kept apart for testing, the rules found the right cause and server every time, with no false alarms. I have not measured the AI agent's accuracy yet.</p><p class="with">Python, LLM tool use, 205 tests</p>
+      <div class="links"><a href="https://vyankateshrohokale.github.io/weirwatch/">Open the Weirwatch demo</a><a href="https://github.com/VyankateshRohokale/weirwatch">Weirwatch code</a></div></article>
     <article class="proj"><h3>watchmend and sponsorcheck</h3>
       <p>Two command-line tools for Debian packagers. One repairs the files that track new upstream releases. The other runs 27 checks on a package before a sponsor sees it.</p><p class="with">Python standard library only, 149 tests</p>
       <div class="links"><a href="https://github.com/VyankateshRohokale/watchmend">watchmend code</a><a href="https://github.com/VyankateshRohokale/sponsorcheck">sponsorcheck code</a></div></article>
