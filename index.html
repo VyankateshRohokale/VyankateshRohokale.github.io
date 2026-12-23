@@ -8,6 +8,13 @@
 <meta property="og:title" content="Vyankatesh Rohokale">
 <meta property="og:description" content="Backend, cloud and AI engineer. Merged code in Metasploit, CrowdStrike FalconPy, Eclipse Thingweb and Ceph.">
 <meta property="og:type" content="website">
+<meta property="og:url" content="https://vyankateshrohokale.github.io/">
+<meta property="og:image" content="https://vyankateshrohokale.github.io/preview.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The name Vyankatesh Rohokale, formed by thousands of glowing particles on black">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://vyankateshrohokale.github.io/">
 <meta name="theme-color" content="#000000">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32'/%3E%3Cpath d='M6 7l10 18L26 7' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -78,6 +85,8 @@ details a{color:var(--fg)}
 .proj .with{color:var(--fg);font-weight:500}
 .proj .links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:18px;font-weight:500}
 .copy>.proj:first-child{padding-top:0;margin-top:0;border-top:0}
+#debian{padding-top:0}#debian .org{margin-top:0}#debian .cap{min-height:136px}#hide{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-bottom:12px}#hide .act{margin:0}
+#secret{width:11em;padding:10px 16px;border:1px solid var(--slate);border-radius:8px;background:#000;color:var(--fg);font:500 17px/1.5 var(--text)}
 #projects{padding-bottom:0}#weirwatch{padding-top:0}#weirwatch .cap{min-height:136px}
 .proj .status{color:var(--amber);font-weight:500;margin-top:6px}
 .todo{margin-top:20px;border-top:1px dashed #56608C}
@@ -177,6 +186,17 @@ nav,main{transition:opacity .35s}
     <ul class="small">
       <li data-pr="4"><a href="https://github.com/eclipse-thingweb/td-tools/pull/110">eclipse-thingweb/td-tools #110</a><span>Exported the protocol detection helpers, with tests</span></li>
       <li data-pr="7"><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">eclipse-thingweb/td-tools #108</a><span>Setup steps for the code generator</span></li></ul></div>
+    <div class="org"><h3>Credited by name</h3>
+    <ul class="small">
+      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy #1549</a><span>Added to the list of contributors in AUTHORS.md</span></li>
+      <li><a href="https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin">Rapid7's Metasploit Wrap-Up</a><span>Named in the weekly release notes for the hashdump docs</span></li>
+      <li><a href="https://github.com/lagunamanuel/logsentry/releases/tag/v1.6.3">LogSentry 1.6.3</a><span>Thanked for reporting failed SSH logins being counted twice, and testing the fix</span></li></ul></div>
+  </div>
+  <div class="stage"><div class="pic" data-shape="1"></div><p class="cap" id="prcap">Each strand is one of the nine pull requests, joining the project it was merged into.<span class="tip"> Point at or open one in the list to light it up.</span></p></div>
+</section>
+
+<section class="part wrap" id="debian">
+  <div class="copy">
     <div class="org"><h3>Debian</h3>
       <p>Maintainer of the stepic package, a tool that hides data inside images. My release 0.5.0-4 fixes a bug from 2021 that damaged non-English text and binary files.</p>
       <p>Uploader of junitparser 5.0.3-1 in the Debian Python Team, a tool that reads and merges test reports. I adopted the package and brought it to the new upstream version. Both are in Debian unstable.</p>
@@ -187,13 +207,8 @@ nav,main{transition:opacity .35s}
       <li><a href="https://packages.debian.org/source/sid/junitparser">junitparser 5.0.3-1</a><span>Package page in Debian unstable</span></li>
       <li><a href="https://salsa.debian.org/python-team/packages/junitparser">python-team/junitparser</a><span>Packaging source</span></li>
       <li><a href="https://bugs.debian.org/1128838">Debian bug #1128838</a><span>Adoption of junitparser, closed by my release</span></li></ul></div>
-    <div class="org"><h3>Credited by name</h3>
-    <ul class="small">
-      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy #1549</a><span>Added to the list of contributors in AUTHORS.md</span></li>
-      <li><a href="https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin">Rapid7's Metasploit Wrap-Up</a><span>Named in the weekly release notes for the hashdump docs</span></li>
-      <li><a href="https://github.com/lagunamanuel/logsentry/releases/tag/v1.6.3">LogSentry 1.6.3</a><span>Thanked for reporting failed SSH logins being counted twice, and testing the fix</span></li></ul></div>
   </div>
-  <div class="stage"><div class="pic" data-shape="1"></div><p class="cap" id="prcap">Each strand is one of the nine pull requests, joining the project it was merged into.<span class="tip"> Point at or open one in the list to light it up.</span></p></div>
+  <div class="stage"><div class="pic" data-shape="2"></div><div class="cap"><div id="hide"><label for="secret">Secret message</label><input id="secret" value="नमस्ते" maxlength="14" autocomplete="off" spellcheck="false"><button class="act" id="peek" type="button">Reveal it</button></div><p id="stcap" role="status">A sketch of stepic: a picture with a message hidden in it.</p></div></div>
 </section>
 
 <section class="part wrap" id="projects">
@@ -205,7 +220,7 @@ nav,main{transition:opacity .35s}
       <div class="links"><a href="https://loadweir.onrender.com/_loadweir/">Live demo</a><a href="https://github.com/VyankateshRohokale/loadweir">Loadweir code</a></div>
       <p class="note">The demo can take a minute to wake up.</p></article>
   </div>
-  <div class="stage"><div class="pic" data-shape="2"></div><div class="cap"><button class="act" id="freeze" type="button">Freeze the middle server</button><p id="lbcap" role="status">A sketch of Loadweir: one stream of requests, three servers.</p></div></div>
+  <div class="stage"><div class="pic" data-shape="3"></div><div class="cap"><button class="act" id="freeze" type="button">Freeze the middle server</button><p id="lbcap" role="status">A sketch of Loadweir: one stream of requests, three servers.</p></div></div>
 </section>
 
 <section class="part wrap" id="weirwatch">
@@ -217,7 +232,7 @@ nav,main{transition:opacity .35s}
       <p>Two command-line tools for Debian packagers. One repairs the files that track new upstream releases. The other runs 27 checks on a package before a sponsor sees it.</p><p class="with">Python standard library only, 149 tests</p>
       <div class="links"><a href="https://github.com/VyankateshRohokale/watchmend">watchmend code</a><a href="https://github.com/VyankateshRohokale/sponsorcheck">sponsorcheck code</a></div></article>
   </div>
-  <div class="stage"><div class="pic" data-shape="3"></div><div class="cap"><button class="act" id="find" type="button">Find the cause</button><p id="wwcap" role="status">A sketch of Weirwatch: three servers, and one of them has a problem.</p></div></div>
+  <div class="stage"><div class="pic" data-shape="4"></div><div class="cap"><button class="act" id="find" type="button">Find the cause</button><p id="wwcap" role="status">A sketch of Weirwatch: three servers, and one of them has a problem.</p></div></div>
 </section>
 
 <section class="part wrap" id="research">
@@ -227,7 +242,7 @@ nav,main{transition:opacity .35s}
     <article class="proj"><h3>Are AI-assisted commits reverted more often?</h3><p>I compared 663 matched pairs of commits across 378 repos. The honest answer is that this sample is too small to tell.</p><div class="links"><a href="https://vyankatesh.hashnode.dev/are-ai-assisted-commits-reverted-more-often-i-checked-663-matched-pairs-the-honest-answer-is-can-t-tell">Read the commit study</a></div></article>
     <p class="lead" style="font-size:17px">Both are independent studies and are not peer reviewed.</p>
   </div>
-  <div class="stage"><div class="pic" data-shape="4"></div><div class="cap"><ul class="key"><li style="--c:var(--hot)">About 248 with high or critical findings</li><li style="--c:var(--amber)">About 145 with lesser findings</li><li style="--c:var(--slate)">About 225 with none</li></ul></div></div>
+  <div class="stage"><div class="pic" data-shape="5"></div><div class="cap"><ul class="key"><li style="--c:var(--hot)">About 248 with high or critical findings</li><li style="--c:var(--amber)">About 145 with lesser findings</li><li style="--c:var(--slate)">About 225 with none</li></ul></div></div>
 </section>
 
 <section class="jobs wrap" id="work"><h2>Work and background</h2>
@@ -248,7 +263,7 @@ nav,main{transition:opacity .35s}
     <div><dt>2025</dt><dd>Deloitte AI Virtual Experience Certificate</dd></div></dl></article>
 </section>
 
-<section class="end wrap" id="contact"><div class="wave" data-shape="5"></div>
+<section class="end wrap" id="contact"><div class="wave" data-shape="6"></div>
   <h2>Have something that breaks?</h2>
   <div><a class="mail" href="mailto:piyushrohokale2525@gmail.com">piyushrohokale2525@gmail.com</a></div>
   <div class="row"><button class="act" id="copy" type="button">Copy email address</button><a href="Vyankatesh_Rohokale_Resume.pdf">Resume</a><a href="https://github.com/VyankateshRohokale">GitHub</a><a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7">LinkedIn</a><a href="https://github.com/sponsors/VyankateshRohokale">Sponsor my open source work</a><span style="color:var(--dim)">Looking for software engineering and AI internships</span></div>
@@ -262,10 +277,11 @@ nav,main{transition:opacity .35s}
 precision highp float;
 in vec4 aR;      // four random numbers per particle
 in vec2 aName;   // where it sits in the name, in px from the h1's corner
+in vec2 aMsg;    // where it sits in the hidden message
 in vec2 aDoc;    // where it sits on the resume, 0 to 1
 in vec2 aCell;   // which of the 618 skills it belongs to, and that skill's severity
-uniform vec2 uRes; uniform float uDpr,uT,uTm,uS,uIntro,uHi,uOut,uFrozen,uCols,uScan,uLit,uFound,uCase;
-uniform vec4 uBox[6];   // centre x,y and half size of each picture, in px
+uniform vec2 uRes; uniform float uDpr,uT,uTm,uS,uIntro,uHi,uOut,uFrozen,uCols,uScan,uLit,uFound,uCase,uBits,uOpen;
+uniform vec4 uBox[7];   // centre x,y and half size of each picture, in px
 uniform vec4 uSheet; uniform float uDoc;   // the resume's place on screen, and how far the particles have gathered
 uniform vec2 uMouse; uniform vec3 uShock; uniform float uPush;
 out vec4 vC;
@@ -293,7 +309,22 @@ void shape(int k,out vec2 p,out vec4 c,out float sz){
     if(uHi>=0.){ if(pr==uHi){a=1.;sz=2.6;col=mix(B,W,.45+.4*step(mg,y));} else a=.13; }
     if(pr>=0.&&aR.z<.07){ float an=aR.w*2.*PI, r=(uHi==pr?17.:9.)*sqrt(aR.y); p=b.xy+vec2(0.,mg)*b.zw+vec2(cos(an),sin(an))*r; c=vec4(W,uHi<0.||uHi==pr?.8:.12); return; }
     c=vec4(col,a*ease(-1.,-.86,y)*(1.-ease(.86,1.,y))); p=b.xy+p*b.zw; return; }
-  if(k==2){ // one stream, three servers
+  if(k==2){ // stepic: a picture whose first pixels carry a message
+    vec2 n=vec2(32.,24.); bool bit=aR.z<.3; float open=ease(0.,1.,clamp(uOpen*1.6-aR.w*.6,0.,1.));
+    float id=floor(aR.x*(bit?max(uBits,1.):768.)); vec2 cell=vec2(mod(id,n.x),floor(id/n.x));
+    float s=min(b.z*2./n.x,b.w*2./n.y)*mix(1.,.74,uOpen); vec2 o=b.xy-vec2(0.,b.w*.27*uOpen)-n*s*.5;
+    p=o+(cell+.5+(vec2(fract(aR.y*37.),aR.w)-.5)*.74)*s;
+    vec2 q=(cell+.5)/n; c=vec4(SL,.5+.15*sin(uT*.8+id*1.7));
+    if(length((q-vec2(.74,.27))*vec2(1.33,1.))<.13) c=vec4(AMB,.75);
+    float a1=.30+abs(q.x-.36)*1.25, a2=.50+abs(q.x-.78)*.95;
+    if(q.y>a2) c=vec4(B,.6); if(q.y>a1) c=q.y<a1+.13?vec4(W,.85):vec4(mix(B,W,.35),.6);
+    if(q.y>.87) c=vec4(B*.8,.35+.2*sin(uT*1.4+cell.y*2.+cell.x*.6));
+    c.a=min(1.,c.a*1.4); sz=2.1;
+    if(id<uBits) c=mix(c,vec4(W,.95),uOpen*(.55+.45*step(.5,fract(sin(id*12.9)*43.7+floor(uT*3.)*.37))));
+    if(bit){ vec2 m=vec2(b.x+aMsg.x*b.z,b.y+b.w*.74+aMsg.y*b.z); c.a*=.25; c=mix(c,vec4(mix(W,B,aR.y*.3),.9),open);
+      p=mix(p,m,open)+sin(PI*open)*vec2(sin(aR.y*6.3),cos(aR.x*6.3))*b.z*.13; sz=mix(2.1,1.9,open); }
+    return; }
+  if(k==3){ // one stream, three servers
     float ln=floor(aR.x*3.)-1.; bool mid=abs(ln)<.5; float t=mid?uTm:uT;
     if(aR.z<.2){ vec2 q; float e=aR.y*4.,f=fract(e)*2.-1.; q=e<1.?vec2(f,-1.):e<2.?vec2(1.,f):e<3.?vec2(f,1.):vec2(-1.,f);
       float r=min(b.z*.2,54.); p=b.xy+vec2(ln*.68,.32)*b.zw+q*(r+(aR.w-.5)*5.); c=vec4(mid?mix(W,HOT,uFrozen):W,mid?.75-.35*uOut:.75); return; }
@@ -304,7 +335,7 @@ void shape(int k,out vec2 p,out vec4 c,out float sz){
     p=b.xy+vec2(x+g*th*.55,y)*b.zw;
     float hot=mid?uFrozen*(1.-uOut):0.;
     c=vec4(mix(mix(W,B,.25+.6*aR.w),HOT,hot),(.62+.3*hot)*ease(-1.,-.88,y)*(1.-ease(.85,1.,y))); return; }
-  if(k==3){ // three servers' response times, one of them in trouble
+  if(k==4){ // three servers' response times, one of them in trouble
     float cn=floor(uCase),cf=fract(uCase); vec4 A=trouble(mod(cn,3.)),Z=trouble(mod(cn+1.,3.));
     float sx=uScan*2.3-1.15;
     if(aR.z<.07){ // the scan line, which then becomes a box around the evidence
@@ -320,7 +351,7 @@ void shape(int k,out vec2 p,out vec4 c,out float sz){
     vec3 col=mix(W,B,.2+.6*fract(aR.w*7.)); float a=fill?.2:.72;
     a*=mix(1.,mix(.3,1.35,u.y),seen); col=mix(col,HOT,seen*u.y);
     c=vec4(col,min(1.,a)*u.z*ease(-1.,-.93,x)*(1.-ease(.93,1.,x))); p=b.xy+vec2(x,y)*b.zw; return; }
-  if(k==4){ // 618 skills
+  if(k==5){ // 618 skills
     float cols=uCols,rows=ceil(618./cols); vec2 g=vec2(mod(aCell.x,cols),floor(aCell.x/cols));
     float s=min(b.z*2./cols,b.w*2./rows); vec2 o=vec2(cols,rows)*s*.5;
     p=b.xy-o+(g+.5+(aR.xy-.5)*.62)*s; float tw=.5+.5*sin(uT*1.3+aCell.x*2.4);
@@ -330,7 +361,7 @@ void shape(int k,out vec2 p,out vec4 c,out float sz){
   float s=(aR.y-.5)*2.; p=b.xy+vec2(x*uRes.x*.5/b.z*1.02,w*en+s*abs(s)*s*.5*en*(.4+.6*sin(x*5.+uT*.6)))*b.zw; c=vec4(mix(W,B,aR.w),.5);
 }
 void main(){
-  float s=clamp(uS,0.,5.); int k=int(min(floor(s),4.)); float f=s-float(k);
+  float s=clamp(uS,0.,6.); int k=int(min(floor(s),5.)); float f=s-float(k);
   vec2 a,b; vec4 ca,cb; float sa,sb; shape(k,a,ca,sa); shape(k+1,b,cb,sb);
   float m=ease(0.,1.,clamp(f*1.55-aR.w*.55,0.,1.));
   vec2 p=mix(a,b,m); float mess=sin(PI*m);
@@ -354,7 +385,7 @@ const $=id=>document.getElementById(id);
 let swarm=null;
 (async()=>{
 const cv=$('swarm'),gl=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});
-const nogl=()=>{$('motion').remove();$('freeze').remove();$('find').remove();document.querySelectorAll('.stage .pic,.wave').forEach(e=>e.style.display='none')};
+const nogl=()=>{$('motion').remove();$('freeze').remove();$('find').remove();$('hide').remove();document.querySelectorAll('.stage .pic,.wave').forEach(e=>e.style.display='none')};
 if(!gl)return nogl();
 const P=gl.createProgram();
 for(const [t,id] of [[gl.VERTEX_SHADER,'vs'],[gl.FRAGMENT_SHADER,'fs']]){const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(s));return nogl()}gl.attachShader(P,s)}
@@ -369,7 +400,7 @@ const sev=[...Array(248).fill(2),...Array(145).fill(1),...Array(225).fill(0)];
 for(let i=617;i;i--){const j=Math.floor(rnd()*(i+1));[sev[i],sev[j]]=[sev[j],sev[i]]}
 const R=new Float32Array(N*4).map(rnd),C=new Float32Array(N*2);for(let i=0;i<N;i++){C[i*2]=i%618;C[i*2+1]=sev[i%618]}
 const buf=(name,data,n)=>{const b=gl.createBuffer(),l=gl.getAttribLocation(P,name);gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,data,gl.STATIC_DRAW);gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,n,gl.FLOAT,false,0,0);return b};
-buf('aR',R,4);buf('aCell',C,2);const nameBuf=buf('aName',new Float32Array(N*2),2),docBuf=buf('aDoc',new Float32Array(N*2),2);
+buf('aR',R,4);buf('aCell',C,2);const nameBuf=buf('aName',new Float32Array(N*2),2),docBuf=buf('aDoc',new Float32Array(N*2),2),msgBuf=buf('aMsg',new Float32Array(N*2),2);
 
 await Promise.race([document.fonts.load('800 100px "Funnel Display"'),new Promise(r=>setTimeout(r,2500))]);
 document.documentElement.classList.add('gl');
@@ -398,7 +429,7 @@ swarm={
   gather(){if(!run||gl.isContextLost())return false;try{if(!docReady&&!(sheet.naturalWidth&&sampleDoc()))return false}catch{return false}docTo=1;return true},
   scatter(){docTo=0}
 };
-const stages=[...document.querySelectorAll('[data-shape]')].sort((a,b)=>a.dataset.shape-b.dataset.shape),box=new Float32Array(24);
+const stages=[...document.querySelectorAll('[data-shape]')].sort((a,b)=>a.dataset.shape-b.dataset.shape),box=new Float32Array(28);
 let pageW=0;
 function size(){W=innerWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;gl.viewport(0,0,cv.width,cv.height);if(W!==pageW){pageW=W;sampleName()}dirty=true}
 function measure(){
@@ -440,7 +471,26 @@ $('find').onclick=()=>{
   dirty=true;
 };
 
-size();
+/* stepic: one byte takes three pixels, starting at the top left */
+const secret=$('secret'),utf8=new TextEncoder();let open=0,opened2=false,peeked=false,bits=0;
+function sampleSecret(){
+  const t=secret.value.trim(),n=utf8.encode(t).length,b=box.subarray(8,12);bits=n*3;$('peek').disabled=!n;
+  if(!n){opened2=false;$('peek').textContent='Reveal it';$('stcap').textContent='Type something to hide in the picture.';dirty=true;return}
+  const c=document.createElement('canvas'),x=c.getContext('2d',{willReadFrequently:true}),w=c.width=1000,h=c.height=360,face='"Funnel Display","Noto Sans Devanagari","Kohinoor Devanagari",system-ui,sans-serif';
+  x.font=`600 100px ${face}`;const fs=Math.min(94000/x.measureText(t).width,185,b[2]?500*.40*b[3]/b[2]:185);
+  x.font=`600 ${fs}px ${face}`;x.textAlign='center';x.textBaseline='middle';x.fillText(t,w/2,h/2);
+  const d=x.getImageData(0,0,w,h).data,on=[];for(let i=3;i<d.length;i+=4)if(d[i]>128)on.push(i>>2);
+  if(on.length){const o=new Float32Array(N*2);for(let i=0;i<N;i++){const p=on[Math.random()*on.length|0];o[i*2]=(p%w+Math.random()-w/2)/500;o[i*2+1]=((p/w|0)+Math.random()-h/2)/500}
+    gl.bindBuffer(gl.ARRAY_BUFFER,msgBuf);gl.bufferData(gl.ARRAY_BUFFER,o,gl.STATIC_DRAW)}
+  $('peek').textContent=opened2?'Hide it again':'Reveal it';
+  $('stcap').textContent=opened2?`${n} bytes came out of the first ${bits} pixels. stepic keeps one byte in the last bits of three pixels.`:`The picture looks normal, but its first ${bits} pixels carry your message.`;
+  if(!run)open=opened2?1:0;dirty=true;
+}
+$('peek').onclick=()=>{peeked=true;opened2=!opened2;sampleSecret()};
+secret.oninput=()=>{peeked=true;sampleSecret()};
+
+size();measure();sampleSecret();$('stcap').textContent='A sketch of stepic: a picture with a message hidden in it.';
+addEventListener('resize',()=>{measure();const t=$('stcap').textContent;sampleSecret();$('stcap').textContent=t});
 function frame(now){
   requestAnimationFrame(frame);
   const dt=Math.min(.05,(now-last)/1000);last=now;
@@ -449,7 +499,9 @@ function frame(now){
     T+=dt;if(state!=='frozen')Tm+=dt;intro=Math.min(1,intro+dt/2.6);shock[2]+=dt;
     if(state==='frozen'&&(since+=dt)>2){state='out';say('No answer for 2 seconds, so its requests now go to the other two.')}
     const go=(v,to,k)=>v+(to-v)*Math.min(1,dt*k);frozen=go(frozen,state==='ok'?0:1,7);out=go(out,state==='out'?1:0,3.2);
-    if(!shown&&S>2.96&&S<3.2)$('find').click();   // it runs once by itself
+    if(!peeked&&S>1.97&&S<2.2)$('peek').click();
+    open=go(open,opened2?1:0,2.6);if(Math.abs(open-(opened2?1:0))<.001)open=opened2?1:0;
+    if(!shown&&S>3.96&&S<4.2)$('find').click();   // it runs once by itself
     if(look==='scan'&&(scan+=dt/1.9)>=1)name();
     if(look!=='scan')lit=go(lit,look==='found'?1:0,6);found=go(found,look==='found'?1:0,5);
     sampleAt=sample-sampleAt<.002?sample:go(sampleAt,sample,4);
@@ -459,8 +511,8 @@ function frame(now){
   const want=measure();S=S===null||!run?want:S+(want-S)*Math.min(1,dt*7);
   gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uDpr,dpr);gl.uniform1f(U.uT,T);gl.uniform1f(U.uTm,Tm);gl.uniform1f(U.uS,S);gl.uniform1f(U.uIntro,intro);gl.uniform1f(U.uHi,hi);
-  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform1f(U.uScan,scan);gl.uniform1f(U.uLit,lit);gl.uniform1f(U.uFound,found);gl.uniform1f(U.uCase,sampleAt);gl.uniform4fv(U['uBox[0]'],box);gl.uniform1f(U.uDoc,doc);gl.uniform4f(U.uSheet,...docBox);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
-  gl.uniform1f(U.uCols,Math.max(12,Math.round(Math.sqrt(618*box[18]/box[19]))));
+  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform1f(U.uScan,scan);gl.uniform1f(U.uLit,lit);gl.uniform1f(U.uFound,found);gl.uniform1f(U.uCase,sampleAt);gl.uniform1f(U.uBits,bits);gl.uniform1f(U.uOpen,open);gl.uniform4fv(U['uBox[0]'],box);gl.uniform1f(U.uDoc,doc);gl.uniform4f(U.uSheet,...docBox);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
+  gl.uniform1f(U.uCols,Math.max(12,Math.round(Math.sqrt(618*box[22]/box[23]))));
   gl.drawArrays(gl.POINTS,0,N);
 }
 requestAnimationFrame(t=>{last=t;frame(t)});
