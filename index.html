@@ -96,9 +96,9 @@ details a{color:var(--fg)}
 .job dl{display:grid;gap:17px}.job dl div{display:grid;grid-template-columns:170px 1fr;gap:20px}
 .job dt{color:var(--dim)}.job dd{font-weight:500}
 
-.end{min-height:100svh;display:grid;align-content:end;padding:12vh 0 56px}
-.wave{height:36vh}
-.end h2{font-size:clamp(44px,7.4vw,124px)}
+.end{min-height:100svh;display:grid;grid-template-rows:minmax(15vh,1fr) auto auto auto;padding:2vh 0 48px;scroll-margin-top:-40px}
+.wave{max-height:42vh;height:100%;align-self:center}
+.end h2{font-size:clamp(40px,min(7.4vw,13svh),124px)}
 .end .mail{display:inline-block;margin-top:30px;font:500 clamp(20px,2.9vw,42px)/1.2 var(--display);letter-spacing:-.02em;overflow-wrap:anywhere}
 .end .row{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:34px}
 .end .act{margin:0}
@@ -175,8 +175,8 @@ nav,main{transition:opacity .35s}
     <ul class="small">
       <li data-pr="4"><a href="https://github.com/eclipse-thingweb/td-tools/pull/110">eclipse-thingweb/td-tools #110</a><span>Exported the protocol detection helpers, with tests</span></li>
       <li data-pr="7"><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">eclipse-thingweb/td-tools #108</a><span>Setup steps for the code generator</span></li></ul></div>
-    <div class="org"><h3>Debian</h3><p class="status">In progress, not uploaded to Debian yet</p>
-      <p>I have maintainer access to stepic on Salsa, Debian's code server, and I'm adopting the package after it lost its maintainer. My updated packaging was reviewed by Jeroen Ploemen.</p>
+    <div class="org"><h3>Debian</h3><p class="status">First upload in progress</p>
+      <p>Maintainer of stepic, Debian's image steganography tool. New release in review.</p>
     <ul class="small">
       <li><a href="https://salsa.debian.org/debian/stepic">debian/stepic</a><span>A tool that hides data inside images</span></li></ul></div>
     <div class="org"><h3>Credited by name</h3>
@@ -221,7 +221,7 @@ nav,main{transition:opacity .35s}
 </section>
 
 <section class="jobs wrap" id="work"><h2>Work and background</h2>
-  <article class="job"><div><h3>VIVY TECH</h3><p class="who">Junior Developer<br>January 2025 to present<br>Remote, with a US team<br>Joined as roughly the fifth engineer</p></div>
+  <article class="job"><div><h3>VIVY TECH</h3><p class="who">Junior Developer<br>January 2025 to present<br>Remote, with a US team<br>Part of the founding engineering team</p></div>
     <ul><li><b>40%</b>lower API latency after splitting services up</li><li><b>30%</b>fewer LLM hallucinations from better prompts</li><li><b>2x</b>data throughput by automating manual steps</li><li><b>AWS</b>AI pipelines shipped on EC2, S3 and Lambda</li></ul></article>
   <article class="job"><div><h3>MHTECHIN</h3><p class="who">Full-stack engineering intern<br>May to July 2025</p></div>
     <ul><li><b>60%</b>fewer deployment issues with Docker and CI</li><li><b>40%</b>faster tasks using new internal tools</li></ul></article>
