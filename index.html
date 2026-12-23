@@ -77,6 +77,8 @@ details a{color:var(--fg)}
 .proj p{margin-top:14px;color:var(--dim);max-width:52ch}
 .proj .with{color:var(--fg);font-weight:500}
 .proj .links{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:18px;font-weight:500}
+.copy>.proj:first-child{padding-top:0;margin-top:0;border-top:0}
+#projects{padding-bottom:0}#weirwatch{padding-top:0}#weirwatch .cap{min-height:136px}
 .proj .status{color:var(--amber);font-weight:500;margin-top:6px}
 .todo{margin-top:20px;border-top:1px dashed #56608C}
 .todo li{display:flex;justify-content:space-between;gap:20px;padding:11px 0;border-bottom:1px dashed #56608C}
@@ -202,6 +204,12 @@ nav,main{transition:opacity .35s}
       <p class="note">Median results, measured on one laptop. <a href="https://github.com/VyankateshRohokale/loadweir#benchmarks">See how I tested it</a></p>
       <div class="links"><a href="https://loadweir.onrender.com/_loadweir/">Live demo</a><a href="https://github.com/VyankateshRohokale/loadweir">Loadweir code</a></div>
       <p class="note">The demo can take a minute to wake up.</p></article>
+  </div>
+  <div class="stage"><div class="pic" data-shape="2"></div><div class="cap"><button class="act" id="freeze" type="button">Freeze the middle server</button><p id="lbcap" role="status">A sketch of Loadweir: one stream of requests, three servers.</p></div></div>
+</section>
+
+<section class="part wrap" id="weirwatch">
+  <div class="copy">
     <article class="proj"><h3>Weirwatch</h3>
       <p>An incident investigator for Loadweir. It reads the logs and metrics after a failure, names the likely cause and shows its evidence. It works with fixed rules, or with an AI agent I wrote from scratch. On 45 simulated incidents kept apart for testing, the rules found the right cause and server every time, with no false alarms. I have not measured the AI agent's accuracy yet.</p><p class="with">Python, LLM tool use, 205 tests</p>
       <div class="links"><a href="https://vyankateshrohokale.github.io/weirwatch/">Open the Weirwatch demo</a><a href="https://github.com/VyankateshRohokale/weirwatch">Weirwatch code</a></div></article>
@@ -209,7 +217,7 @@ nav,main{transition:opacity .35s}
       <p>Two command-line tools for Debian packagers. One repairs the files that track new upstream releases. The other runs 27 checks on a package before a sponsor sees it.</p><p class="with">Python standard library only, 149 tests</p>
       <div class="links"><a href="https://github.com/VyankateshRohokale/watchmend">watchmend code</a><a href="https://github.com/VyankateshRohokale/sponsorcheck">sponsorcheck code</a></div></article>
   </div>
-  <div class="stage"><div class="pic" data-shape="2"></div><div class="cap"><button class="act" id="freeze" type="button">Freeze the middle server</button><p id="lbcap" role="status">A sketch of Loadweir: one stream of requests, three servers.</p></div></div>
+  <div class="stage"><div class="pic" data-shape="3"></div><div class="cap"><button class="act" id="find" type="button">Find the cause</button><p id="wwcap" role="status">A sketch of Weirwatch: three servers, and one of them has a problem.</p></div></div>
 </section>
 
 <section class="part wrap" id="research">
@@ -219,7 +227,7 @@ nav,main{transition:opacity .35s}
     <article class="proj"><h3>Are AI-assisted commits reverted more often?</h3><p>I compared 663 matched pairs of commits across 378 repos. The honest answer is that this sample is too small to tell.</p><div class="links"><a href="https://vyankatesh.hashnode.dev/are-ai-assisted-commits-reverted-more-often-i-checked-663-matched-pairs-the-honest-answer-is-can-t-tell">Read the commit study</a></div></article>
     <p class="lead" style="font-size:17px">Both are independent studies and are not peer reviewed.</p>
   </div>
-  <div class="stage"><div class="pic" data-shape="3"></div><div class="cap"><ul class="key"><li style="--c:var(--hot)">About 248 with high or critical findings</li><li style="--c:var(--amber)">About 145 with lesser findings</li><li style="--c:var(--slate)">About 225 with none</li></ul></div></div>
+  <div class="stage"><div class="pic" data-shape="4"></div><div class="cap"><ul class="key"><li style="--c:var(--hot)">About 248 with high or critical findings</li><li style="--c:var(--amber)">About 145 with lesser findings</li><li style="--c:var(--slate)">About 225 with none</li></ul></div></div>
 </section>
 
 <section class="jobs wrap" id="work"><h2>Work and background</h2>
@@ -240,7 +248,7 @@ nav,main{transition:opacity .35s}
     <div><dt>2025</dt><dd>Deloitte AI Virtual Experience Certificate</dd></div></dl></article>
 </section>
 
-<section class="end wrap" id="contact"><div class="wave" data-shape="4"></div>
+<section class="end wrap" id="contact"><div class="wave" data-shape="5"></div>
   <h2>Have something that breaks?</h2>
   <div><a class="mail" href="mailto:piyushrohokale2525@gmail.com">piyushrohokale2525@gmail.com</a></div>
   <div class="row"><button class="act" id="copy" type="button">Copy email address</button><a href="Vyankatesh_Rohokale_Resume.pdf">Resume</a><a href="https://github.com/VyankateshRohokale">GitHub</a><a href="https://www.linkedin.com/in/vyankatesh-rohokale-695b342a7">LinkedIn</a><a href="https://github.com/sponsors/VyankateshRohokale">Sponsor my open source work</a><span style="color:var(--dim)">Looking for software engineering and AI internships</span></div>
@@ -256,14 +264,21 @@ in vec4 aR;      // four random numbers per particle
 in vec2 aName;   // where it sits in the name, in px from the h1's corner
 in vec2 aDoc;    // where it sits on the resume, 0 to 1
 in vec2 aCell;   // which of the 618 skills it belongs to, and that skill's severity
-uniform vec2 uRes; uniform float uDpr,uT,uTm,uS,uIntro,uHi,uOut,uFrozen,uCols;
-uniform vec4 uBox[5];   // centre x,y and half size of each picture, in px
+uniform vec2 uRes; uniform float uDpr,uT,uTm,uS,uIntro,uHi,uOut,uFrozen,uCols,uScan,uLit,uFound,uCase;
+uniform vec4 uBox[6];   // centre x,y and half size of each picture, in px
 uniform vec4 uSheet; uniform float uDoc;   // the resume's place on screen, and how far the particles have gathered
 uniform vec2 uMouse; uniform vec3 uShock; uniform float uPush;
 out vec4 vC;
 const vec3 W=vec3(.90,.93,1.),B=vec3(.36,.50,1.),HOT=vec3(1.,.34,.18),AMB=vec3(1.,.68,.22),SL=vec3(.27,.33,.58);
 const float PI=3.14159265;
 float ease(float a,float b,float x){return smoothstep(a,b,x);}
+
+// Weirwatch's three examples: which server, where the fault starts, and the box around it (centre and half height)
+vec4 trouble(float n){ return n<.5?vec4(0.,-.12,-.06,.30):n<1.5?vec4(1.,.05,.74,.17):vec4(-1.,-.42,-.66,.28); }
+vec3 trace(float n,float ln,float x){
+  float h=.07+.018*sin(x*21.+ln*5.+uT*.5)+.012*sin(x*47.-ln*9.-uT*.8); vec4 t=trouble(n); float f=abs(ln-t.x)<.5?ease(t.y,t.y+.05,x):0., v=1.;
+  if(n<.5) h+=f*(.26+.035*sin(x*39.+uT)); else if(n<1.5){ h*=1.-f; v=1.-.45*f; } else h+=f*.27*ease(-.22,.22,sin((x-t.y)*17.));
+  return vec3(h,f,v); }
 
 void shape(int k,out vec2 p,out vec4 c,out float sz){
   vec4 b=uBox[k]; sz=1.6;
@@ -289,7 +304,23 @@ void shape(int k,out vec2 p,out vec4 c,out float sz){
     p=b.xy+vec2(x+g*th*.55,y)*b.zw;
     float hot=mid?uFrozen*(1.-uOut):0.;
     c=vec4(mix(mix(W,B,.25+.6*aR.w),HOT,hot),(.62+.3*hot)*ease(-1.,-.88,y)*(1.-ease(.85,1.,y))); return; }
-  if(k==3){ // 618 skills
+  if(k==3){ // three servers' response times, one of them in trouble
+    float cn=floor(uCase),cf=fract(uCase); vec4 A=trouble(mod(cn,3.)),Z=trouble(mod(cn+1.,3.));
+    float sx=uScan*2.3-1.15;
+    if(aR.z<.07){ // the scan line, which then becomes a box around the evidence
+      vec4 r=mix(A,Z,cf); float e=aR.y*4.,g=fract(e)*2.-1.; vec2 q=e<1.?vec2(g,-1.):e<2.?vec2(1.,g):e<3.?vec2(g,1.):vec2(-1.,g);
+      vec2 bx=vec2((r.y+1.)*.5,r.z)+q*vec2((1.-r.y)*.5,r.w);
+      p=b.xy+mix(vec2(sx,aR.x*2.-1.),bx,uFound)*b.zw+(aR.zw*vec2(14.,1.)-.5)*2.5;
+      float on=ease(0.,.05,uScan)*(1.-ease(.94,1.,uScan)); c=vec4(mix(W,HOT,uFound*.55),max(on*(1.-uFound),uFound)*uLit*.85); return; }
+    float ln=floor(aR.x*3.)-1., x=fract(aR.y+uT*(.012+.01*aR.w))*2.-1.;
+    vec3 u=mix(trace(mod(cn,3.),ln,x),trace(mod(cn+1.,3.),ln,x),cf);   // height, how much of the fault is here, visibility
+    float g=(aR.z-.535)*2.15; bool fill=aR.w<.45; float th=.028+.02*u.y;
+    float y=ln*.64+.12-u.x+(fill?aR.w*aR.w*4.9*(u.x+.07):g*abs(g)*th);
+    float seen=ease(-.02,.02,sx-x)*uLit;
+    vec3 col=mix(W,B,.2+.6*fract(aR.w*7.)); float a=fill?.2:.72;
+    a*=mix(1.,mix(.3,1.35,u.y),seen); col=mix(col,HOT,seen*u.y);
+    c=vec4(col,min(1.,a)*u.z*ease(-1.,-.93,x)*(1.-ease(.93,1.,x))); p=b.xy+vec2(x,y)*b.zw; return; }
+  if(k==4){ // 618 skills
     float cols=uCols,rows=ceil(618./cols); vec2 g=vec2(mod(aCell.x,cols),floor(aCell.x/cols));
     float s=min(b.z*2./cols,b.w*2./rows); vec2 o=vec2(cols,rows)*s*.5;
     p=b.xy-o+(g+.5+(aR.xy-.5)*.62)*s; float tw=.5+.5*sin(uT*1.3+aCell.x*2.4);
@@ -299,7 +330,7 @@ void shape(int k,out vec2 p,out vec4 c,out float sz){
   float s=(aR.y-.5)*2.; p=b.xy+vec2(x*uRes.x*.5/b.z*1.02,w*en+s*abs(s)*s*.5*en*(.4+.6*sin(x*5.+uT*.6)))*b.zw; c=vec4(mix(W,B,aR.w),.5);
 }
 void main(){
-  float s=clamp(uS,0.,4.); int k=int(min(floor(s),3.)); float f=s-float(k);
+  float s=clamp(uS,0.,5.); int k=int(min(floor(s),4.)); float f=s-float(k);
   vec2 a,b; vec4 ca,cb; float sa,sb; shape(k,a,ca,sa); shape(k+1,b,cb,sb);
   float m=ease(0.,1.,clamp(f*1.55-aR.w*.55,0.,1.));
   vec2 p=mix(a,b,m); float mess=sin(PI*m);
@@ -323,7 +354,7 @@ const $=id=>document.getElementById(id);
 let swarm=null;
 (async()=>{
 const cv=$('swarm'),gl=cv.getContext('webgl2',{alpha:false,antialias:false,powerPreference:'high-performance'});
-const nogl=()=>{$('motion').remove();$('freeze').remove();document.querySelectorAll('.stage .pic,.wave').forEach(e=>e.style.display='none')};
+const nogl=()=>{$('motion').remove();$('freeze').remove();$('find').remove();document.querySelectorAll('.stage .pic,.wave').forEach(e=>e.style.display='none')};
 if(!gl)return nogl();
 const P=gl.createProgram();
 for(const [t,id] of [[gl.VERTEX_SHADER,'vs'],[gl.FRAGMENT_SHADER,'fs']]){const s=gl.createShader(t);gl.shaderSource(s,$(id).textContent);gl.compileShader(s);if(!gl.getShaderParameter(s,gl.COMPILE_STATUS)){console.error(gl.getShaderInfoLog(s));return nogl()}gl.attachShader(P,s)}
@@ -367,7 +398,7 @@ swarm={
   gather(){if(!run||gl.isContextLost())return false;try{if(!docReady&&!(sheet.naturalWidth&&sampleDoc()))return false}catch{return false}docTo=1;return true},
   scatter(){docTo=0}
 };
-const stages=[...document.querySelectorAll('[data-shape]')].sort((a,b)=>a.dataset.shape-b.dataset.shape),box=new Float32Array(20);
+const stages=[...document.querySelectorAll('[data-shape]')].sort((a,b)=>a.dataset.shape-b.dataset.shape),box=new Float32Array(24);
 let pageW=0;
 function size(){W=innerWidth;H=innerHeight;dpr=Math.min(devicePixelRatio||1,2);cv.width=W*dpr;cv.height=H*dpr;gl.viewport(0,0,cv.width,cv.height);if(W!==pageW){pageW=W;sampleName()}dirty=true}
 function measure(){
@@ -397,6 +428,18 @@ $('freeze').onclick=()=>{
   dirty=true;
 };
 
+/* Weirwatch: scan the recording, name the cause, then offer the next one */
+const causes=['Cause: slow server. The middle one suddenly takes much longer to answer.','Cause: server killed. The bottom one stops answering and stays down.','Cause: flapping health check. The top one keeps switching between healthy and unhealthy.'];
+let look='idle',scan=1,lit=0,found=0,sample=0,sampleAt=0,shown=false;
+const tell=t=>$('wwcap').textContent=t;
+function name(){look='found';scan=1;tell(causes[sample%3]);$('find').textContent='Try another failure';if(!run)lit=found=1}
+$('find').onclick=()=>{
+  shown=true;
+  if(look==='idle'){look='scan';scan=0;lit=1;found=0;tell('Reading the logs and metrics.');if(!run)name()}
+  else if(look==='found'){look='idle';sample++;$('find').textContent='Find the cause';tell('A new failure. One of the three servers has a problem.');if(!run){lit=found=0;sampleAt=sample}}
+  dirty=true;
+};
+
 size();
 function frame(now){
   requestAnimationFrame(frame);
@@ -406,14 +449,18 @@ function frame(now){
     T+=dt;if(state!=='frozen')Tm+=dt;intro=Math.min(1,intro+dt/2.6);shock[2]+=dt;
     if(state==='frozen'&&(since+=dt)>2){state='out';say('No answer for 2 seconds, so its requests now go to the other two.')}
     const go=(v,to,k)=>v+(to-v)*Math.min(1,dt*k);frozen=go(frozen,state==='ok'?0:1,7);out=go(out,state==='out'?1:0,3.2);
+    if(!shown&&S>2.96&&S<3.2)$('find').click();   // it runs once by itself
+    if(look==='scan'&&(scan+=dt/1.9)>=1)name();
+    if(look!=='scan')lit=go(lit,look==='found'?1:0,6);found=go(found,look==='found'?1:0,5);
+    sampleAt=sample-sampleAt<.002?sample:go(sampleAt,sample,4);
   }
   if(run)doc=docTo>doc?Math.min(1,doc+dt/.95):Math.max(0,doc-dt/.95);else doc=0;
   if($('paper').open){const b=sheet.getBoundingClientRect();docBox=[b.left,b.top,b.width,b.height]}
   const want=measure();S=S===null||!run?want:S+(want-S)*Math.min(1,dt*7);
   gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);
   gl.uniform2f(U.uRes,W,H);gl.uniform1f(U.uDpr,dpr);gl.uniform1f(U.uT,T);gl.uniform1f(U.uTm,Tm);gl.uniform1f(U.uS,S);gl.uniform1f(U.uIntro,intro);gl.uniform1f(U.uHi,hi);
-  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform4fv(U['uBox[0]'],box);gl.uniform1f(U.uDoc,doc);gl.uniform4f(U.uSheet,...docBox);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
-  gl.uniform1f(U.uCols,Math.max(12,Math.round(Math.sqrt(618*box[14]/box[15]))));
+  gl.uniform1f(U.uOut,out);gl.uniform1f(U.uFrozen,frozen);gl.uniform1f(U.uScan,scan);gl.uniform1f(U.uLit,lit);gl.uniform1f(U.uFound,found);gl.uniform1f(U.uCase,sampleAt);gl.uniform4fv(U['uBox[0]'],box);gl.uniform1f(U.uDoc,doc);gl.uniform4f(U.uSheet,...docBox);gl.uniform2f(U.uMouse,...mouse);gl.uniform1f(U.uPush,push);gl.uniform3f(U.uShock,...shock);
+  gl.uniform1f(U.uCols,Math.max(12,Math.round(Math.sqrt(618*box[18]/box[19]))));
   gl.drawArrays(gl.POINTS,0,N);
 }
 requestAnimationFrame(t=>{last=t;frame(t)});
