@@ -144,7 +144,7 @@ nav,main{transition:opacity .35s}
     <p class="lead">Nine pull requests accepted at CrowdStrike, Metasploit, Ceph and Eclipse Thingweb in December 2026.</p>
     <div class="org"><h3>CrowdStrike</h3><p>A cybersecurity giant, <a href="https://www.crowdstrike.com/en-us/blog/crowdstrike-leader-in-2026-gartner-magic-quadrant-for-endpoint-protection/">named a Leader by Gartner</a> in endpoint protection seven times in a row. FalconPy is its official Python SDK.</p>
     <div class="prs">
-      <details data-pr="8"><summary><b>Every machine's full output, not just page one</b><span>CrowdStrike/falconpy #1546, merged into the samples branch</span></summary><div>
+      <details data-pr="8"><summary><b>Every machine's full output, not just page one</b><span>CrowdStrike/falconpy #1546, now in the main branch</span></summary><div>
         <p><strong>The bug.</strong> FalconPy's sample for running one command on many machines printed only the first page of each result, so long output was cut off.</p>
         <p><strong>The fix.</strong> It now fetches every page for each machine, and closes the sessions only after the last one. It came with nine tests, and four of them fail on the old code.</p><a href="https://github.com/CrowdStrike/falconpy/pull/1546">Read #1546 on GitHub</a></div></details>
     </div></div>
@@ -175,13 +175,19 @@ nav,main{transition:opacity .35s}
     <ul class="small">
       <li data-pr="4"><a href="https://github.com/eclipse-thingweb/td-tools/pull/110">eclipse-thingweb/td-tools #110</a><span>Exported the protocol detection helpers, with tests</span></li>
       <li data-pr="7"><a href="https://github.com/eclipse-thingweb/td-tools/pull/108">eclipse-thingweb/td-tools #108</a><span>Setup steps for the code generator</span></li></ul></div>
-    <div class="org"><h3>Debian</h3><p class="status">First upload in progress</p>
-      <p>Maintainer of stepic, Debian's image steganography tool. New release in review.</p>
+    <div class="org"><h3>Debian</h3>
+      <p>Maintainer of the stepic package, a tool that hides data inside images. My release 0.5.0-4 fixes a bug from 2021 that damaged non-English text and binary files.</p>
+      <p>Uploader of junitparser 5.0.3-1 in the Debian Python Team, a tool that reads and merges test reports. I adopted the package and brought it to the new upstream version. Both are in Debian unstable.</p>
     <ul class="small">
-      <li><a href="https://salsa.debian.org/debian/stepic">debian/stepic</a><span>A tool that hides data inside images</span></li></ul></div>
+      <li><a href="https://packages.debian.org/source/sid/stepic">stepic 0.5.0-4</a><span>Package page in Debian unstable</span></li>
+      <li><a href="https://salsa.debian.org/debian/stepic">debian/stepic</a><span>Packaging source and my patches</span></li>
+      <li><a href="https://bugs.debian.org/1158266">Debian bug #1158266</a><span>stepic review and upload by Jeroen Ploemen, a Debian Developer</span></li>
+      <li><a href="https://packages.debian.org/source/sid/junitparser">junitparser 5.0.3-1</a><span>Package page in Debian unstable</span></li>
+      <li><a href="https://salsa.debian.org/python-team/packages/junitparser">python-team/junitparser</a><span>Packaging source</span></li>
+      <li><a href="https://bugs.debian.org/1128838">Debian bug #1128838</a><span>Adoption of junitparser, closed by my release</span></li></ul></div>
     <div class="org"><h3>Credited by name</h3>
     <ul class="small">
-      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy #1549</a><span>Contributor credit, approved by Dixon Styres at CrowdStrike. Merge pending</span></li>
+      <li><a href="https://github.com/CrowdStrike/falconpy/pull/1549">CrowdStrike FalconPy #1549</a><span>Added to the list of contributors in AUTHORS.md</span></li>
       <li><a href="https://www.rapid7.com/blog/post/pt-metasploit-wrapup-nemesiis-php2shell-nvidia-garak-plugin">Rapid7's Metasploit Wrap-Up</a><span>Named in the weekly release notes for the hashdump docs</span></li>
       <li><a href="https://github.com/lagunamanuel/logsentry/releases/tag/v1.6.3">LogSentry 1.6.3</a><span>Thanked for reporting failed SSH logins being counted twice, and testing the fix</span></li></ul></div>
   </div>
@@ -218,9 +224,9 @@ nav,main{transition:opacity .35s}
 
 <section class="jobs wrap" id="work"><h2>Work and background</h2>
   <article class="job"><div><h3>VIVY TECH</h3><p class="who">Junior Developer<br>January 2025 to present<br>Remote, with a US team<br>Part of the founding engineering team</p></div>
-    <ul><li><b>40%</b>lower API latency after splitting services up</li><li><b>30%</b>fewer LLM hallucinations from better prompts</li><li><b>2x</b>data throughput by automating manual steps</li><li><b>AWS</b>AI pipelines shipped on EC2, S3 and Lambda</li></ul></article>
+    <ul><li><b>Faster</b>answers, with live market data from the Yahoo Finance API instead of a model search</li><li><b>Fewer</b>LLM hallucinations, using context files and shorter prompts</li><li><b>Auto</b>push notifications, scripted with Google's SDK</li><li><b>AWS</b>AI pipelines shipped on EC2, S3 and Lambda</li></ul></article>
   <article class="job"><div><h3>MHTECHIN</h3><p class="who">Full-stack engineering intern<br>May to July 2025</p></div>
-    <ul><li><b>60%</b>fewer deployment issues with Docker and CI</li><li><b>40%</b>faster tasks using new internal tools</li></ul></article>
+    <ul><li><b>Fewer</b>deployment issues with Docker and CI</li><li><b>Faster</b>tasks using new internal tools</li></ul></article>
   <article class="job"><div><h3>Skills</h3></div><dl>
     <div><dt>Languages</dt><dd>Python, Java, JavaScript, TypeScript, SQL, C, C++, C#, Bash</dd></div>
     <div><dt>Backend and web</dt><dd>FastAPI, Flask, Spring Boot, REST APIs, microservices, Angular, MySQL, PostgreSQL</dd></div>
